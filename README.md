@@ -226,7 +226,9 @@ drawio-diagrams/
 │   ├── styles.md                      # 风格选型速查
 │   └── diagram-recipes.md             # 12 类图型配方
 └── examples/
-    └── project-lifecycle.*            # 完整示例（spec + 三件套）
+    ├── project-lifecycle.*            # 完整示例（spec + 三件套）
+    ├── from-text/                     # 文字输入 → 流程图 演示
+    └── bufferqueue/                   # Android BufferQueue 四图（架构/步骤/状态机/内部流程）
 ```
 
 ## ❓ FAQ

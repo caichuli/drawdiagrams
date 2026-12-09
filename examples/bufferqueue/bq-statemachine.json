@@ -1,0 +1,18 @@
+{
+  "style": "paper-pastel",
+  "title": "Buffer 状态机 · BufferState 流转",
+  "direction": "TB",
+  "nodes": [
+    { "id": "free", "label": "FREE", "subtitle": "所有权 · BufferQueue", "shape": "rounded", "color": "neutral", "w": 170, "x": 445, "y": 60 },
+    { "id": "deq", "label": "DEQUEUED", "subtitle": "所有权 · 生产者", "shape": "rounded", "color": "info", "w": 170, "x": 730, "y": 330 },
+    { "id": "queued", "label": "QUEUED", "subtitle": "所有权 · BufferQueue 队列", "shape": "rounded", "color": "accent", "w": 170, "x": 445, "y": 620 },
+    { "id": "acq", "label": "ACQUIRED", "subtitle": "所有权 · 消费者", "shape": "rounded", "color": "success", "w": 170, "x": 160, "y": 330 },
+    { "id": "core", "label": "GraphicBuffer 复用", "subtitle": "避免重复创建共享内存", "shape": "note", "color": "warning", "w": 200, "h": 90, "x": 430, "y": 310 }
+  ],
+  "edges": [
+    { "from": "free", "to": "deq", "exit": "right", "entry": "top", "label": "dequeueBuffer" },
+    { "from": "deq", "to": "queued", "exit": "bottom", "entry": "right", "label": "queueBuffer" },
+    { "from": "queued", "to": "acq", "exit": "left", "entry": "bottom", "label": "acquireBuffer" },
+    { "from": "acq", "to": "free", "exit": "top", "entry": "left", "label": "releaseBuffer" }
+  ]
+}

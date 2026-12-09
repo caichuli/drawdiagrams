@@ -1,0 +1,182 @@
+{
+  "style": "paper-pastel",
+  "title": "dequeueBuffer 内部流程 · BufferQueueProducer",
+  "direction": "LR",
+  "nodes": [
+    {
+      "id": "start",
+      "label": "dequeueBuffer",
+      "shape": "pill",
+      "color": "accent",
+      "w": 130,
+      "x": 40,
+      "y": 280
+    },
+    {
+      "id": "proc",
+      "label": "waitForFreeSlotThenRelock",
+      "subtitle": "寻找 FREE 状态的可用 Slot",
+      "color": "info",
+      "w": 220,
+      "x": 220,
+      "y": 266
+    },
+    {
+      "id": "d1",
+      "label": "mFreeBuffers 有可用？",
+      "shape": "diamond",
+      "color": "warning",
+      "w": 170,
+      "h": 90,
+      "x": 500,
+      "y": 255
+    },
+    {
+      "id": "take",
+      "label": "取已关联 Buffer",
+      "subtitle": "直接复用 · 零创建成本",
+      "color": "success",
+      "w": 180,
+      "x": 495,
+      "y": 100
+    },
+    {
+      "id": "d2",
+      "label": "mFreeSlots 有可用？",
+      "shape": "diamond",
+      "color": "warning",
+      "w": 170,
+      "h": 90,
+      "x": 760,
+      "y": 255
+    },
+    {
+      "id": "alloc",
+      "label": "关联新 GraphicBuffer",
+      "subtitle": "mAllocator 懒加载创建共享内存",
+      "color": "warning",
+      "w": 180,
+      "x": 755,
+      "y": 500
+    },
+    {
+      "id": "d3",
+      "label": "同步阻塞模式？",
+      "shape": "diamond",
+      "color": "warning",
+      "w": 170,
+      "h": 90,
+      "x": 1020,
+      "y": 255
+    },
+    {
+      "id": "wait",
+      "label": "阻塞等待",
+      "subtitle": "mDequeueCondition.wait",
+      "color": "neutral",
+      "w": 180,
+      "x": 1010,
+      "y": 650
+    },
+    {
+      "id": "block",
+      "label": "WOULD_BLOCK (-1)",
+      "shape": "pill",
+      "color": "danger",
+      "w": 220,
+      "x": 1240,
+      "y": 650
+    },
+    {
+      "id": "state",
+      "label": "Slot → DEQUEUED",
+      "subtitle": "状态扭转 · 完成 Buffer 关联",
+      "color": "info",
+      "w": 210,
+      "x": 1280,
+      "y": 266
+    },
+    {
+      "id": "end",
+      "label": "返回 Slot 索引",
+      "shape": "pill",
+      "color": "success",
+      "w": 160,
+      "x": 1540,
+      "y": 280
+    }
+  ],
+  "edges": [
+    {
+      "from": "start",
+      "to": "proc"
+    },
+    {
+      "from": "proc",
+      "to": "d1"
+    },
+    {
+      "from": "d1",
+      "to": "take",
+      "exit": "top",
+      "entry": "bottom",
+      "label": "有"
+    },
+    {
+      "from": "d1",
+      "to": "d2",
+      "label": "无"
+    },
+    {
+      "from": "d2",
+      "to": "alloc",
+      "exit": "bottom",
+      "entry": "top",
+      "label": "有"
+    },
+    {
+      "from": "d2",
+      "to": "d3",
+      "label": "无"
+    },
+    {
+      "from": "d3",
+      "to": "block",
+      "exit": "right",
+      "entry": "left",
+      "label": "非阻塞"
+    },
+    {
+      "from": "d3",
+      "to": "wait",
+      "exit": "bottom",
+      "entry": "top",
+      "label": "阻塞",
+      "dash": true
+    },
+    {
+      "from": "wait",
+      "to": "proc",
+      "exit": "left",
+      "entry": "bottom",
+      "dash": true,
+      "label": "被唤醒后重试"
+    },
+    {
+      "from": "take",
+      "to": "state",
+      "exit": "right",
+      "entry": "top"
+    },
+    {
+      "from": "alloc",
+      "to": "state",
+      "exit": "right",
+      "entry": "bottom"
+    },
+    {
+      "from": "state",
+      "to": "end"
+    }
+  ]
+}

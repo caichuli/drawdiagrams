@@ -1,0 +1,176 @@
+{
+  "style": "paper-pastel",
+  "title": "BufferQueue 架构 · 生产者-消费者模型",
+  "direction": "TB",
+  "nodes": [
+    {
+      "id": "prodbox",
+      "label": "生产者进程（App 侧）",
+      "shape": "container",
+      "x": 60,
+      "y": 120,
+      "w": 300,
+      "h": 320
+    },
+    {
+      "id": "app",
+      "label": "App（SurfaceView）",
+      "subtitle": "生产者 · 绘制 UI",
+      "color": "primary",
+      "w": 230,
+      "x": 95,
+      "y": 170
+    },
+    {
+      "id": "surface",
+      "label": "Surface",
+      "subtitle": "封装 IGraphicBufferProducer",
+      "color": "info",
+      "w": 230,
+      "x": 95,
+      "y": 300
+    },
+    {
+      "id": "bqbox",
+      "label": "BufferQueueCore（跨进程 · Binder + 共享内存）",
+      "shape": "container",
+      "x": 430,
+      "y": 70,
+      "w": 475,
+      "h": 480
+    },
+    {
+      "id": "bqp",
+      "label": "BufferQueueProducer",
+      "subtitle": "实现 IGraphicBufferProducer 接口",
+      "color": "primary",
+      "w": 350,
+      "x": 465,
+      "y": 120
+    },
+    {
+      "id": "slots",
+      "label": "mSlots[64]",
+      "subtitle": "Slot 数组 · 存 Buffer",
+      "color": "neutral",
+      "w": 150,
+      "x": 565,
+      "y": 210
+    },
+    {
+      "id": "freeslots",
+      "label": "mFreeSlots",
+      "subtitle": "FREE · 未关联",
+      "color": "neutral",
+      "w": 150,
+      "x": 735,
+      "y": 210
+    },
+    {
+      "id": "freebuffers",
+      "label": "mFreeBuffers",
+      "subtitle": "FREE · 已关联可复用",
+      "color": "neutral",
+      "w": 150,
+      "x": 565,
+      "y": 306
+    },
+    {
+      "id": "queue",
+      "label": "mQueue",
+      "subtitle": "FIFO · 已填充待消费",
+      "color": "accent",
+      "w": 150,
+      "x": 735,
+      "y": 306
+    },
+    {
+      "id": "alloc",
+      "label": "mAllocator",
+      "subtitle": "懒加载创建共享内存",
+      "color": "warning",
+      "w": 165,
+      "x": 465,
+      "y": 402
+    },
+    {
+      "id": "bqc",
+      "label": "BufferQueueConsumer",
+      "subtitle": "实现 IGraphicBufferConsumer 接口",
+      "color": "success",
+      "w": 350,
+      "x": 465,
+      "y": 478
+    },
+    {
+      "id": "consbox",
+      "label": "消费者进程（系统侧）",
+      "shape": "container",
+      "x": 940,
+      "y": 420,
+      "w": 330,
+      "h": 270
+    },
+    {
+      "id": "glc",
+      "label": "GLConsumer / SurfaceTexture",
+      "subtitle": "消费者封装",
+      "color": "success",
+      "w": 260,
+      "x": 975,
+      "y": 475
+    },
+    {
+      "id": "sf",
+      "label": "SurfaceFlinger",
+      "subtitle": "合成上屏 · 截屏时充当生产者",
+      "color": "primary",
+      "w": 260,
+      "x": 975,
+      "y": 595
+    }
+  ],
+  "edges": [
+    {
+      "from": "app",
+      "to": "surface"
+    },
+    {
+      "from": "surface",
+      "to": "bqp",
+      "label": "dequeue / queueBuffer",
+      "exit": "top",
+      "entry": "left"
+    },
+    {
+      "from": "bqp",
+      "to": "slots",
+      "label": "分配关联"
+    },
+    {
+      "from": "slots",
+      "to": "freeslots"
+    },
+    {
+      "from": "slots",
+      "to": "freebuffers",
+      "dash": true,
+      "label": "releaseBuffer 归还"
+    },
+    {
+      "from": "queue",
+      "to": "bqc",
+      "label": "acquireBuffer 出队"
+    },
+    {
+      "from": "bqc",
+      "to": "glc",
+      "label": "acquire / release"
+    },
+    {
+      "from": "glc",
+      "to": "sf",
+      "label": "updateTexImage"
+    }
+  ]
+}
