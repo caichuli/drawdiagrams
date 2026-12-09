@@ -223,6 +223,85 @@ def ortho_path(pts, r=11):
     return " ".join(segs)
 
 
+def _seg_hits_rect(p, q, rect, m=6):
+    """轴对齐线段是否与矩形（外扩 margin m）相交。"""
+    (x1, y1), (x2, y2) = p, q
+    rx, ry, rw, rh = rect
+    if abs(y1 - y2) < 0.5:  # 水平段
+        if not (ry - m < y1 < ry + rh + m): return False
+        lo, hi = sorted((x1, x2))
+        return lo < rx + rw + m and hi > rx - m
+    if abs(x1 - x2) < 0.5:  # 垂直段
+        if not (rx - m < x1 < rx + rw + m): return False
+        lo, hi = sorted((y1, y2))
+        return lo < ry + rh + m and hi > ry - m
+    return False
+
+
+def _first_hit(p, q, rects):
+    for r in rects:
+        if _seg_hits_rect(p, q, r): return r
+    return None
+
+
+def _pt_in_rect(pt, rect):
+    x, y = pt; rx, ry, rw, rh = rect
+    return rx <= x <= rx + rw and ry <= y <= ry + rh
+
+
+def _avoid_segment(p, q, rects, is_last, prefer=None):
+    """若线段 p→q 穿越某矩形，尝试侧移绕行。返回替换折点（含 p、q）或 None。
+    prefer: 目标锚点坐标——平局或接近时优先选靠目标一侧的走廊。"""
+    blocker = _first_hit(p, q, rects)
+    if blocker is None: return None
+    vertical = abs(q[1] - p[1]) >= abs(q[0] - p[0])
+    bx, by, bw, bh = blocker
+    M, CL = 14, 10  # 走廊间距 / 拐点离障碍间距
+    if vertical:
+        x, ya, yb = p[0], p[1], q[1]
+        d = 1 if yb >= ya else -1
+        near = by - CL if d > 0 else by + bh + CL
+        far = by + bh + CL if d > 0 else by - CL
+        for nx in sorted([bx - M, bx + bw + M], key=lambda c: (abs(c - x), abs(c - (prefer if prefer is not None else x)))):
+            j1 = (ya + near) / 2 if (near - ya) * d > 0 else ya + d * 20
+            j2 = (far + yb) / 2 if (yb - far) * d > 0 else yb - d * 20
+            new = [(x, ya), (x, j1), (nx, j1), (nx, j2), (x, j2), (x, yb)] if is_last \
+                else [(x, ya), (x, j1), (nx, j1), (nx, yb), (x, yb)]
+            if all(_first_hit(new[i], new[i + 1], rects) is None for i in range(len(new) - 1)):
+                return new
+    else:
+        y, xa, xb = p[1], p[0], q[0]
+        d = 1 if xb >= xa else -1
+        near = bx - CL if d > 0 else bx + bw + CL
+        far = bx + bw + CL if d > 0 else bx - CL
+        for ny in sorted([by - M, by + bh + M], key=lambda c: (abs(c - y), abs(c - (prefer if prefer is not None else y)))):
+            j1 = (xa + near) / 2 if (near - xa) * d > 0 else xa + d * 20
+            j2 = (far + xb) / 2 if (xb - far) * d > 0 else xb - d * 20
+            new = [(xa, y), (j1, y), (j1, ny), (j2, ny), (j2, y), (xb, y)] if is_last \
+                else [(xa, y), (j1, y), (j1, ny), (j2, y), (xb, y)]
+            if all(_first_hit(new[i], new[i + 1], rects) is None for i in range(len(new) - 1)):
+                return new
+    return None
+
+
+def _polyline_mid(pts):
+    """折线累计长度中点坐标（用于放置边标签）。"""
+    lens = []
+    total = 0
+    for i in range(len(pts) - 1):
+        l = abs(pts[i+1][0] - pts[i][0]) + abs(pts[i+1][1] - pts[i][1])
+        lens.append(l); total += l
+    half = total / 2
+    acc = 0
+    for i, l in enumerate(lens):
+        if acc + l >= half:
+            t = (half - acc) / l if l else 0
+            return (pts[i][0] + (pts[i+1][0] - pts[i][0]) * t,
+                    pts[i][1] + (pts[i+1][1] - pts[i][1]) * t)
+        acc += l
+    return pts[-1]
+
+
 def render_svg(spec, st, containers, sizes, placed, rel, offx, offy, pageW, pageH, title, caption, direction):
     """把布局结果渲染为静态 SVG 预览（零依赖、离线可看）。"""
     node_by_id = {n["id"]: n for n in spec["nodes"]}
@@ -339,6 +418,7 @@ def render_svg(spec, st, containers, sizes, placed, rel, offx, offy, pageW, page
                 "left": (x, y + h / 2), "right": (x + w, y + h / 2)}[side]
 
     OPP = {"top": "bottom", "bottom": "top", "left": "right", "right": "left"}
+    all_rects = dict(geo)
     for e in spec.get("edges", []):
         if e["from"] not in geo or e["to"] not in geo: continue
         sx, sy, sw_, sh_ = geo[e["from"]]; tx, ty, tw, th = geo[e["to"]]
@@ -390,6 +470,35 @@ def render_svg(spec, st, containers, sizes, placed, rel, offx, offy, pageW, page
             if abs(p[0] - ded[-1][0]) > 1 or abs(p[1] - ded[-1][1]) > 1:
                 ded.append(p)
         pts = ded
+        # 避障：穿节点矩形 → 侧移绕行；横线穿容器标题条 → 平移让开（最多 3 轮）
+        obs = []
+        for nid, r in all_rects.items():
+            if nid in (e["from"], e["to"]): continue
+            if _pt_in_rect((ex, ey), r) or _pt_in_rect((ix, iy), r): continue  # 端点所在容器合法跨越
+            obs.append(r)
+        strips = [(all_rects[nid][0], all_rects[nid][1], all_rects[nid][2], 34)
+                  for nid in all_rects if nid in containers]  # 容器标题条区（仅水平段避让）
+        for _ in range(3):
+            changed = False
+            newpts = [pts[0]]
+            for i in range(len(pts) - 1):
+                p, q = pts[i], pts[i + 1]
+                is_last = (i == len(pts) - 2)
+                pool = list(obs)
+                if abs(q[0] - p[0]) >= abs(q[1] - p[1]):  # 水平段额外避让标题条
+                    pool += strips
+                sub = _avoid_segment(p, q, pool, is_last, prefer=(ix if abs(q[1] - p[1]) >= abs(q[0] - p[0]) else iy))
+                if sub:
+                    newpts.extend(sub[1:]); changed = True
+                else:
+                    newpts.append(q)
+            if not changed: break
+            ded = [newpts[0]]
+            for p in newpts[1:]:
+                if abs(p[0] - ded[-1][0]) > 1 or abs(p[1] - ded[-1][1]) > 1:
+                    ded.append(p)
+            pts = ded
+        lx, ly = _polyline_mid(pts)
         d = ortho_path(pts)
         S.append(f'<path d="{d}" fill="none" stroke="{c}" stroke-width="{st["edgeWidth"]}"{dash} marker-end="url(#arr{mi})"/>')
         lbl = e.get("label")

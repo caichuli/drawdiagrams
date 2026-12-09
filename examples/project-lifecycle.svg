@@ -30,5 +30,5 @@
 <path d="M365,827 L308,827 Q298,827 298,816 L298,715 Q298,704 286,704 L230,704" fill="none" stroke="#D97F6B" stroke-width="1.5" marker-end="url(#arr1)"/>
 <text x="298" y="760" text-anchor="middle" font-size="10" fill="#8A877B" paint-order="stroke" stroke="#ECEAE0" stroke-width="4">不通过</text>
 <path d="M145,670 L145,469 Q145,458 156,458 L350,458" fill="none" stroke="#7FA8D9" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arr2)"/>
-<text x="248" y="453" text-anchor="middle" font-size="10" fill="#8A877B" paint-order="stroke" stroke="#ECEAE0" stroke-width="4">回归</text>
+<text x="145" y="456" text-anchor="middle" font-size="10" fill="#8A877B" paint-order="stroke" stroke="#ECEAE0" stroke-width="4">回归</text>
 </svg>
