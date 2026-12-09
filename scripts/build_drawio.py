@@ -392,15 +392,16 @@ def render_svg(spec, st, containers, sizes, placed, rel, offx, offy, pageW, page
         # 文本
         sub = n.get("subtitle")
         fs = n.get("fontSize", st["fontSize"])
+        sub_c = r.get("font") or st["mutedColor"]  # 角色配了 font 则副标题跟随（高饱和块可读性）
         if shape == "actor":
             ty0 = y + h + 14
             body.append(f'<text x="{cx}" y="{ty0}" text-anchor="middle" font-size="{fs}" fill="{font_c}">{svg_esc(n.get("label",""))}</text>')
             if sub:
-                body.append(f'<text x="{cx}" y="{ty0+13}" text-anchor="middle" font-size="9" fill="{st["mutedColor"]}">{svg_esc(sub)}</text>')
+                body.append(f'<text x="{cx}" y="{ty0+13}" text-anchor="middle" font-size="9" fill="{sub_c}">{svg_esc(sub)}</text>')
             return "".join(body)
         elif sub:
             body.append(f'<text x="{cx}" y="{cy - 4}" text-anchor="middle" font-size="{fs}" fill="{font_c}">{svg_esc(n.get("label",""))}</text>')
-            body.append(f'<text x="{cx}" y="{cy + 14}" text-anchor="middle" font-size="9" fill="{st["mutedColor"]}">{svg_esc(sub)}</text>')
+            body.append(f'<text x="{cx}" y="{cy + 14}" text-anchor="middle" font-size="9" fill="{sub_c}">{svg_esc(sub)}</text>')
         else:
             body.append(f'<text x="{cx}" y="{cy + fs*0.36:.0f}" text-anchor="middle" font-size="{fs}" fill="{font_c}">{svg_esc(n.get("label",""))}</text>')
         # 非容器节点统一套柔和投影

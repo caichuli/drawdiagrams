@@ -1,560 +1,1628 @@
 {
   "paper-pastel": {
     "label": "奶油纸感（默认，柔和粉彩手账风）",
-    "bg": "#ECEAE0", "titleColor": "#2B2A26", "textColor": "#2B2A26", "mutedColor": "#8A877B",
-    "fontFamily": "Helvetica", "fontSize": 12, "titleSize": 20,
-    "radius": 10, "strokeWidth": 1.5,
-    "edgeColor": "#6E6C64", "edgeWidth": 1.5, "dashedColor": "#7FA8D9",
+    "bg": "#ECEAE0",
+    "titleColor": "#2B2A26",
+    "textColor": "#2B2A26",
+    "mutedColor": "#8A877B",
+    "fontFamily": "Helvetica",
+    "fontSize": 12,
+    "titleSize": 20,
+    "radius": 10,
+    "strokeWidth": 1.5,
+    "edgeColor": "#6E6C64",
+    "edgeWidth": 1.5,
+    "dashedColor": "#7FA8D9",
     "edgeLabelColor": "#8A877B",
     "roles": {
-      "primary":   {"fill": "#E4DEF8", "stroke": "#9F8BD9"},
-      "success":   {"fill": "#D6E8DA", "stroke": "#7FB98F"},
-      "info":      {"fill": "#DBEBF7", "stroke": "#6FA8C9"},
-      "neutral":   {"fill": "#E4E2D8", "stroke": "#98968A"},
-      "warning":   {"fill": "#FBE4D2", "stroke": "#E09A6F"},
-      "danger":    {"fill": "#F8DCD6", "stroke": "#D97F6B"},
-      "accent":    {"fill": "#FBE4D2", "stroke": "#E09A6F", "font": "#C96F4A"}
+      "primary": {
+        "fill": "#E4DEF8",
+        "stroke": "#9F8BD9"
+      },
+      "success": {
+        "fill": "#D6E8DA",
+        "stroke": "#7FB98F"
+      },
+      "info": {
+        "fill": "#DBEBF7",
+        "stroke": "#6FA8C9"
+      },
+      "neutral": {
+        "fill": "#E4E2D8",
+        "stroke": "#98968A"
+      },
+      "warning": {
+        "fill": "#FBE4D2",
+        "stroke": "#E09A6F"
+      },
+      "danger": {
+        "fill": "#F8DCD6",
+        "stroke": "#D97F6B"
+      },
+      "accent": {
+        "fill": "#FBE4D2",
+        "stroke": "#E09A6F",
+        "font": "#C96F4A"
+      }
     },
-    "caption": {"bg": "#DBD8CB", "stroke": "#A9A697", "color": "#6E6C64"}
+    "caption": {
+      "bg": "#DBD8CB",
+      "stroke": "#A9A697",
+      "color": "#6E6C64"
+    }
   },
   "classic-blue": {
     "label": "draw.io 官方经典蓝",
-    "bg": "#FFFFFF", "titleColor": "#1A1A1A", "textColor": "#1A1A1A", "mutedColor": "#666666",
-    "fontFamily": "Helvetica", "fontSize": 12, "titleSize": 20,
-    "radius": 6, "strokeWidth": 1.5,
-    "edgeColor": "#4D4D4D", "edgeWidth": 1.5, "dashedColor": "#999999",
+    "bg": "#FFFFFF",
+    "titleColor": "#1A1A1A",
+    "textColor": "#1A1A1A",
+    "mutedColor": "#666666",
+    "fontFamily": "Helvetica",
+    "fontSize": 12,
+    "titleSize": 20,
+    "radius": 6,
+    "strokeWidth": 1.5,
+    "edgeColor": "#4D4D4D",
+    "edgeWidth": 1.5,
+    "dashedColor": "#999999",
     "edgeLabelColor": "#4D4D4D",
     "roles": {
-      "primary":   {"fill": "#DAE8FC", "stroke": "#6C8EBF"},
-      "success":   {"fill": "#D5E8D4", "stroke": "#82B366"},
-      "info":      {"fill": "#FFF2CC", "stroke": "#D6B656"},
-      "neutral":   {"fill": "#F5F5F5", "stroke": "#666666"},
-      "warning":   {"fill": "#FFE6CC", "stroke": "#D79B00"},
-      "danger":    {"fill": "#F8CECC", "stroke": "#B85450"},
-      "accent":    {"fill": "#E1D5E7", "stroke": "#9673A6"}
+      "primary": {
+        "fill": "#DAE8FC",
+        "stroke": "#6C8EBF"
+      },
+      "success": {
+        "fill": "#D5E8D4",
+        "stroke": "#82B366"
+      },
+      "info": {
+        "fill": "#FFF2CC",
+        "stroke": "#D6B656"
+      },
+      "neutral": {
+        "fill": "#F5F5F5",
+        "stroke": "#666666"
+      },
+      "warning": {
+        "fill": "#FFE6CC",
+        "stroke": "#D79B00"
+      },
+      "danger": {
+        "fill": "#F8CECC",
+        "stroke": "#B85450"
+      },
+      "accent": {
+        "fill": "#E1D5E7",
+        "stroke": "#9673A6"
+      }
     },
-    "caption": {"bg": "#F5F5F5", "stroke": "#CCCCCC", "color": "#666666"}
+    "caption": {
+      "bg": "#F5F5F5",
+      "stroke": "#CCCCCC",
+      "color": "#666666"
+    }
   },
   "midnight": {
     "label": "深色模式（午夜蓝灰）",
-    "bg": "#1E222A", "titleColor": "#E8EAED", "textColor": "#E8EAED", "mutedColor": "#9AA0A6",
-    "fontFamily": "Helvetica", "fontSize": 12, "titleSize": 20,
-    "radius": 8, "strokeWidth": 1.5,
-    "edgeColor": "#9AA0A6", "edgeWidth": 1.5, "dashedColor": "#7B93B8",
+    "bg": "#1E222A",
+    "titleColor": "#E8EAED",
+    "textColor": "#E8EAED",
+    "mutedColor": "#9AA0A6",
+    "fontFamily": "Helvetica",
+    "fontSize": 12,
+    "titleSize": 20,
+    "radius": 8,
+    "strokeWidth": 1.5,
+    "edgeColor": "#9AA0A6",
+    "edgeWidth": 1.5,
+    "dashedColor": "#7B93B8",
     "edgeLabelColor": "#9AA0A6",
     "roles": {
-      "primary":   {"fill": "#31405A", "stroke": "#7B93B8"},
-      "success":   {"fill": "#2E4638", "stroke": "#6FAF7F"},
-      "info":      {"fill": "#2A3D52", "stroke": "#6BA3C4"},
-      "neutral":   {"fill": "#2C303A", "stroke": "#6E7278"},
-      "warning":   {"fill": "#4A3A28", "stroke": "#D0A05C"},
-      "danger":    {"fill": "#4A2C2C", "stroke": "#C97970"},
-      "accent":    {"fill": "#3D3153", "stroke": "#9C7FD0"}
+      "primary": {
+        "fill": "#31405A",
+        "stroke": "#7B93B8"
+      },
+      "success": {
+        "fill": "#2E4638",
+        "stroke": "#6FAF7F"
+      },
+      "info": {
+        "fill": "#2A3D52",
+        "stroke": "#6BA3C4"
+      },
+      "neutral": {
+        "fill": "#2C303A",
+        "stroke": "#6E7278"
+      },
+      "warning": {
+        "fill": "#4A3A28",
+        "stroke": "#D0A05C"
+      },
+      "danger": {
+        "fill": "#4A2C2C",
+        "stroke": "#C97970"
+      },
+      "accent": {
+        "fill": "#3D3153",
+        "stroke": "#9C7FD0"
+      }
     },
-    "caption": {"bg": "#2C303A", "stroke": "#4A4E56", "color": "#9AA0A6"}
+    "caption": {
+      "bg": "#2C303A",
+      "stroke": "#4A4E56",
+      "color": "#9AA0A6"
+    }
   },
   "cyberpunk-neon": {
     "label": "赛博朋克霓虹（黑底霓光）",
-    "bg": "#0D0221", "titleColor": "#F2F7FF", "textColor": "#F2F7FF", "mutedColor": "#8A9FC9",
-    "fontFamily": "Consolas", "fontSize": 12, "titleSize": 22,
-    "radius": 4, "strokeWidth": 2,
-    "edgeColor": "#00F0FF", "edgeWidth": 1.5, "dashedColor": "#FF2A6D",
+    "bg": "#0D0221",
+    "titleColor": "#F2F7FF",
+    "textColor": "#F2F7FF",
+    "mutedColor": "#8A9FC9",
+    "fontFamily": "Consolas",
+    "fontSize": 12,
+    "titleSize": 22,
+    "radius": 4,
+    "strokeWidth": 2,
+    "edgeColor": "#00F0FF",
+    "edgeWidth": 1.5,
+    "dashedColor": "#FF2A6D",
     "edgeLabelColor": "#8A9FC9",
     "roles": {
-      "primary":   {"fill": "#1B1464", "stroke": "#00F0FF"},
-      "success":   {"fill": "#0B3D2E", "stroke": "#05FFA1"},
-      "info":      {"fill": "#3A1D6E", "stroke": "#B537F2"},
-      "neutral":   {"fill": "#1A1A2E", "stroke": "#5A5F8A"},
-      "warning":   {"fill": "#3D2B00", "stroke": "#FFC73A"},
-      "danger":    {"fill": "#3D0A20", "stroke": "#FF2A6D"},
-      "accent":    {"fill": "#3D0A20", "stroke": "#FF2A6D", "font": "#FF7BAC"}
+      "primary": {
+        "fill": "#1B1464",
+        "stroke": "#00F0FF"
+      },
+      "success": {
+        "fill": "#0B3D2E",
+        "stroke": "#05FFA1"
+      },
+      "info": {
+        "fill": "#3A1D6E",
+        "stroke": "#B537F2"
+      },
+      "neutral": {
+        "fill": "#1A1A2E",
+        "stroke": "#5A5F8A"
+      },
+      "warning": {
+        "fill": "#3D2B00",
+        "stroke": "#FFC73A"
+      },
+      "danger": {
+        "fill": "#3D0A20",
+        "stroke": "#FF2A6D"
+      },
+      "accent": {
+        "fill": "#3D0A20",
+        "stroke": "#FF2A6D",
+        "font": "#FF7BAC"
+      }
     },
-    "caption": {"bg": "#16102E", "stroke": "#3D2B6E", "color": "#8A9FC9"}
+    "caption": {
+      "bg": "#16102E",
+      "stroke": "#3D2B6E",
+      "color": "#8A9FC9"
+    }
   },
   "blueprint": {
     "label": "工程蓝图（深蓝底白线）",
-    "bg": "#1C3A5E", "titleColor": "#FFFFFF", "textColor": "#FFFFFF", "mutedColor": "#A9C4E0",
-    "fontFamily": "Courier New", "fontSize": 12, "titleSize": 20,
-    "radius": 0, "strokeWidth": 1.5,
-    "edgeColor": "#FFFFFF", "edgeWidth": 1.2, "dashedColor": "#A9C4E0",
+    "bg": "#1C3A5E",
+    "titleColor": "#FFFFFF",
+    "textColor": "#FFFFFF",
+    "mutedColor": "#A9C4E0",
+    "fontFamily": "Courier New",
+    "fontSize": 12,
+    "titleSize": 20,
+    "radius": 0,
+    "strokeWidth": 1.5,
+    "edgeColor": "#FFFFFF",
+    "edgeWidth": 1.2,
+    "dashedColor": "#A9C4E0",
     "edgeLabelColor": "#A9C4E0",
     "roles": {
-      "primary":   {"fill": "#2E5380", "stroke": "#FFFFFF"},
-      "success":   {"fill": "#2E5E52", "stroke": "#BFE3D6"},
-      "info":      {"fill": "#284E76", "stroke": "#B8D4EE"},
-      "neutral":   {"fill": "#24466E", "stroke": "#8FB0D0"},
-      "warning":   {"fill": "#5E5330", "stroke": "#E8D48A"},
-      "danger":    {"fill": "#5E3030", "stroke": "#E8A9A9"},
-      "accent":    {"fill": "#4A2E5E", "stroke": "#D4B8EE"}
+      "primary": {
+        "fill": "#2E5380",
+        "stroke": "#FFFFFF"
+      },
+      "success": {
+        "fill": "#2E5E52",
+        "stroke": "#BFE3D6"
+      },
+      "info": {
+        "fill": "#284E76",
+        "stroke": "#B8D4EE"
+      },
+      "neutral": {
+        "fill": "#24466E",
+        "stroke": "#8FB0D0"
+      },
+      "warning": {
+        "fill": "#5E5330",
+        "stroke": "#E8D48A"
+      },
+      "danger": {
+        "fill": "#5E3030",
+        "stroke": "#E8A9A9"
+      },
+      "accent": {
+        "fill": "#4A2E5E",
+        "stroke": "#D4B8EE"
+      }
     },
-    "caption": {"bg": "#24466E", "stroke": "#8FB0D0", "color": "#A9C4E0"}
+    "caption": {
+      "bg": "#24466E",
+      "stroke": "#8FB0D0",
+      "color": "#A9C4E0"
+    }
   },
   "minimal-mono": {
     "label": "黑白极简",
-    "bg": "#FFFFFF", "titleColor": "#000000", "textColor": "#000000", "mutedColor": "#888888",
-    "fontFamily": "Helvetica", "fontSize": 12, "titleSize": 20,
-    "radius": 0, "strokeWidth": 1.2,
-    "edgeColor": "#000000", "edgeWidth": 1.2, "dashedColor": "#888888",
+    "bg": "#FFFFFF",
+    "titleColor": "#000000",
+    "textColor": "#000000",
+    "mutedColor": "#888888",
+    "fontFamily": "Helvetica",
+    "fontSize": 12,
+    "titleSize": 20,
+    "radius": 0,
+    "strokeWidth": 1.2,
+    "edgeColor": "#000000",
+    "edgeWidth": 1.2,
+    "dashedColor": "#888888",
     "edgeLabelColor": "#888888",
     "roles": {
-      "primary":   {"fill": "#FFFFFF", "stroke": "#000000"},
-      "success":   {"fill": "#F2F2F2", "stroke": "#000000"},
-      "info":      {"fill": "#FFFFFF", "stroke": "#666666"},
-      "neutral":   {"fill": "#F2F2F2", "stroke": "#888888"},
-      "warning":   {"fill": "#E6E6E6", "stroke": "#000000"},
-      "danger":    {"fill": "#D9D9D9", "stroke": "#000000"},
-      "accent":    {"fill": "#000000", "stroke": "#000000", "font": "#FFFFFF"}
+      "primary": {
+        "fill": "#FFFFFF",
+        "stroke": "#000000"
+      },
+      "success": {
+        "fill": "#F2F2F2",
+        "stroke": "#000000"
+      },
+      "info": {
+        "fill": "#FFFFFF",
+        "stroke": "#666666"
+      },
+      "neutral": {
+        "fill": "#F2F2F2",
+        "stroke": "#888888"
+      },
+      "warning": {
+        "fill": "#E6E6E6",
+        "stroke": "#000000"
+      },
+      "danger": {
+        "fill": "#D9D9D9",
+        "stroke": "#000000"
+      },
+      "accent": {
+        "fill": "#000000",
+        "stroke": "#000000",
+        "font": "#FFFFFF"
+      }
     },
-    "caption": {"bg": "#F2F2F2", "stroke": "#CCCCCC", "color": "#666666"}
+    "caption": {
+      "bg": "#F2F2F2",
+      "stroke": "#CCCCCC",
+      "color": "#666666"
+    }
   },
   "sketch-hand": {
     "label": "手绘涂鸦（sketchy 抖动线）",
-    "bg": "#FFFDF5", "titleColor": "#33322E", "textColor": "#33322E", "mutedColor": "#9A968A",
-    "fontFamily": "Comic Sans MS", "fontSize": 12, "titleSize": 22,
-    "radius": 12, "strokeWidth": 1.5, "sketch": true,
-    "edgeColor": "#6B675C", "edgeWidth": 1.5, "dashedColor": "#B0A2D0",
+    "bg": "#FFFDF5",
+    "titleColor": "#33322E",
+    "textColor": "#33322E",
+    "mutedColor": "#9A968A",
+    "fontFamily": "Comic Sans MS",
+    "fontSize": 12,
+    "titleSize": 22,
+    "radius": 12,
+    "strokeWidth": 1.5,
+    "sketch": true,
+    "edgeColor": "#6B675C",
+    "edgeWidth": 1.5,
+    "dashedColor": "#B0A2D0",
     "edgeLabelColor": "#9A968A",
     "roles": {
-      "primary":   {"fill": "#F3EDFF", "stroke": "#A48FD8"},
-      "success":   {"fill": "#E9F5E5", "stroke": "#8FBF7A"},
-      "info":      {"fill": "#E3F1FB", "stroke": "#7AAFD4"},
-      "neutral":   {"fill": "#F7F3E8", "stroke": "#B0AA96"},
-      "warning":   {"fill": "#FDF0DC", "stroke": "#E0A860"},
-      "danger":    {"fill": "#FBE3DD", "stroke": "#D9806B"},
-      "accent":    {"fill": "#FDF0DC", "stroke": "#E0A860", "font": "#C97B4A"}
+      "primary": {
+        "fill": "#F3EDFF",
+        "stroke": "#A48FD8"
+      },
+      "success": {
+        "fill": "#E9F5E5",
+        "stroke": "#8FBF7A"
+      },
+      "info": {
+        "fill": "#E3F1FB",
+        "stroke": "#7AAFD4"
+      },
+      "neutral": {
+        "fill": "#F7F3E8",
+        "stroke": "#B0AA96"
+      },
+      "warning": {
+        "fill": "#FDF0DC",
+        "stroke": "#E0A860"
+      },
+      "danger": {
+        "fill": "#FBE3DD",
+        "stroke": "#D9806B"
+      },
+      "accent": {
+        "fill": "#FDF0DC",
+        "stroke": "#E0A860",
+        "font": "#C97B4A"
+      }
     },
-    "caption": {"bg": "#F3EFDF", "stroke": "#C4BEA8", "color": "#8A877B"}
+    "caption": {
+      "bg": "#F3EFDF",
+      "stroke": "#C4BEA8",
+      "color": "#8A877B"
+    }
   },
   "corporate-navy": {
     "label": "商务藏青",
-    "bg": "#F7F8FA", "titleColor": "#14213D", "textColor": "#14213D", "mutedColor": "#6B7280",
-    "fontFamily": "Helvetica", "fontSize": 12, "titleSize": 20,
-    "radius": 4, "strokeWidth": 1.5,
-    "edgeColor": "#3D4E6B", "edgeWidth": 1.5, "dashedColor": "#8FA3BF",
+    "bg": "#F7F8FA",
+    "titleColor": "#14213D",
+    "textColor": "#14213D",
+    "mutedColor": "#6B7280",
+    "fontFamily": "Helvetica",
+    "fontSize": 12,
+    "titleSize": 20,
+    "radius": 4,
+    "strokeWidth": 1.5,
+    "edgeColor": "#3D4E6B",
+    "edgeWidth": 1.5,
+    "dashedColor": "#8FA3BF",
     "edgeLabelColor": "#6B7280",
     "roles": {
-      "primary":   {"fill": "#14213D", "stroke": "#14213D", "font": "#FFFFFF"},
-      "success":   {"fill": "#DFF0E4", "stroke": "#3E7A52"},
-      "info":      {"fill": "#DCE8F7", "stroke": "#2E5A9E"},
-      "neutral":   {"fill": "#EAECEF", "stroke": "#8B9199"},
-      "warning":   {"fill": "#FBEEDC", "stroke": "#C68A2E"},
-      "danger":    {"fill": "#F7DCDC", "stroke": "#A64040"},
-      "accent":    {"fill": "#F2C94C", "stroke": "#B98A00", "font": "#5E4A00"}
+      "primary": {
+        "fill": "#14213D",
+        "stroke": "#14213D",
+        "font": "#FFFFFF"
+      },
+      "success": {
+        "fill": "#DFF0E4",
+        "stroke": "#3E7A52"
+      },
+      "info": {
+        "fill": "#DCE8F7",
+        "stroke": "#2E5A9E"
+      },
+      "neutral": {
+        "fill": "#EAECEF",
+        "stroke": "#8B9199"
+      },
+      "warning": {
+        "fill": "#FBEEDC",
+        "stroke": "#C68A2E"
+      },
+      "danger": {
+        "fill": "#F7DCDC",
+        "stroke": "#A64040"
+      },
+      "accent": {
+        "fill": "#F2C94C",
+        "stroke": "#B98A00",
+        "font": "#5E4A00"
+      }
     },
-    "caption": {"bg": "#E8EAEE", "stroke": "#C0C5CE", "color": "#5A6472"}
+    "caption": {
+      "bg": "#E8EAEE",
+      "stroke": "#C0C5CE",
+      "color": "#5A6472"
+    }
   },
   "ant-design": {
     "label": "Ant Design 组件风",
-    "bg": "#F5F5F5", "titleColor": "#262626", "textColor": "#262626", "mutedColor": "#8C8C8C",
-    "fontFamily": "Helvetica", "fontSize": 12, "titleSize": 20,
-    "radius": 8, "strokeWidth": 1.2,
-    "edgeColor": "#595959", "edgeWidth": 1.2, "dashedColor": "#BFBFBF",
+    "bg": "#F5F5F5",
+    "titleColor": "#262626",
+    "textColor": "#262626",
+    "mutedColor": "#8C8C8C",
+    "fontFamily": "Helvetica",
+    "fontSize": 12,
+    "titleSize": 20,
+    "radius": 8,
+    "strokeWidth": 1.2,
+    "edgeColor": "#595959",
+    "edgeWidth": 1.2,
+    "dashedColor": "#BFBFBF",
     "edgeLabelColor": "#8C8C8C",
     "roles": {
-      "primary":   {"fill": "#E6F4FF", "stroke": "#1677FF"},
-      "success":   {"fill": "#F6FFED", "stroke": "#52C41A"},
-      "info":      {"fill": "#FFF7E6", "stroke": "#FAAD14"},
-      "neutral":   {"fill": "#FFFFFF", "stroke": "#D9D9D9"},
-      "warning":   {"fill": "#FFF2E8", "stroke": "#FA8C16"},
-      "danger":    {"fill": "#FFF1F0", "stroke": "#FF4D4F"},
-      "accent":    {"fill": "#F9F0FF", "stroke": "#722ED1"}
+      "primary": {
+        "fill": "#E6F4FF",
+        "stroke": "#1677FF"
+      },
+      "success": {
+        "fill": "#F6FFED",
+        "stroke": "#52C41A"
+      },
+      "info": {
+        "fill": "#FFF7E6",
+        "stroke": "#FAAD14"
+      },
+      "neutral": {
+        "fill": "#FFFFFF",
+        "stroke": "#D9D9D9"
+      },
+      "warning": {
+        "fill": "#FFF2E8",
+        "stroke": "#FA8C16"
+      },
+      "danger": {
+        "fill": "#FFF1F0",
+        "stroke": "#FF4D4F"
+      },
+      "accent": {
+        "fill": "#F9F0FF",
+        "stroke": "#722ED1"
+      }
     },
-    "caption": {"bg": "#FFFFFF", "stroke": "#D9D9D9", "color": "#595959"}
+    "caption": {
+      "bg": "#FFFFFF",
+      "stroke": "#D9D9D9",
+      "color": "#595959"
+    }
   },
   "github-light": {
     "label": "GitHub Light 文档风",
-    "bg": "#FFFFFF", "titleColor": "#1F2328", "textColor": "#1F2328", "mutedColor": "#656D76",
-    "fontFamily": "Helvetica", "fontSize": 12, "titleSize": 20,
-    "radius": 6, "strokeWidth": 1.2,
-    "edgeColor": "#656D76", "edgeWidth": 1.2, "dashedColor": "#8C959F",
+    "bg": "#FFFFFF",
+    "titleColor": "#1F2328",
+    "textColor": "#1F2328",
+    "mutedColor": "#656D76",
+    "fontFamily": "Helvetica",
+    "fontSize": 12,
+    "titleSize": 20,
+    "radius": 6,
+    "strokeWidth": 1.2,
+    "edgeColor": "#656D76",
+    "edgeWidth": 1.2,
+    "dashedColor": "#8C959F",
     "edgeLabelColor": "#656D76",
     "roles": {
-      "primary":   {"fill": "#DDF4FF", "stroke": "#0969DA"},
-      "success":   {"fill": "#DAFBE1", "stroke": "#1A7F37"},
-      "info":      {"fill": "#FFF8C5", "stroke": "#9A6700"},
-      "neutral":   {"fill": "#F6F8FA", "stroke": "#D0D7DE"},
-      "warning":   {"fill": "#FFF1E5", "stroke": "#BC4C00"},
-      "danger":    {"fill": "#FFEBE9", "stroke": "#CF222E"},
-      "accent":    {"fill": "#FBF0FF", "stroke": "#8250DF"}
+      "primary": {
+        "fill": "#DDF4FF",
+        "stroke": "#0969DA"
+      },
+      "success": {
+        "fill": "#DAFBE1",
+        "stroke": "#1A7F37"
+      },
+      "info": {
+        "fill": "#FFF8C5",
+        "stroke": "#9A6700"
+      },
+      "neutral": {
+        "fill": "#F6F8FA",
+        "stroke": "#D0D7DE"
+      },
+      "warning": {
+        "fill": "#FFF1E5",
+        "stroke": "#BC4C00"
+      },
+      "danger": {
+        "fill": "#FFEBE9",
+        "stroke": "#CF222E"
+      },
+      "accent": {
+        "fill": "#FBF0FF",
+        "stroke": "#8250DF"
+      }
     },
-    "caption": {"bg": "#F6F8FA", "stroke": "#D0D7DE", "color": "#656D76"}
+    "caption": {
+      "bg": "#F6F8FA",
+      "stroke": "#D0D7DE",
+      "color": "#656D76"
+    }
   },
   "dracula": {
     "label": "Dracula 配色",
-    "bg": "#282A36", "titleColor": "#F8F8F2", "textColor": "#F8F8F2", "mutedColor": "#6272A4",
-    "fontFamily": "Consolas", "fontSize": 12, "titleSize": 20,
-    "radius": 8, "strokeWidth": 1.5,
-    "edgeColor": "#6272A4", "edgeWidth": 1.5, "dashedColor": "#BD93F9",
+    "bg": "#282A36",
+    "titleColor": "#F8F8F2",
+    "textColor": "#F8F8F2",
+    "mutedColor": "#6272A4",
+    "fontFamily": "Consolas",
+    "fontSize": 12,
+    "titleSize": 20,
+    "radius": 8,
+    "strokeWidth": 1.5,
+    "edgeColor": "#6272A4",
+    "edgeWidth": 1.5,
+    "dashedColor": "#BD93F9",
     "edgeLabelColor": "#6272A4",
     "roles": {
-      "primary":   {"fill": "#44475A", "stroke": "#BD93F9"},
-      "success":   {"fill": "#2E4239", "stroke": "#50FA7B"},
-      "info":      {"fill": "#3A4B5E", "stroke": "#8BE9FD"},
-      "neutral":   {"fill": "#343746", "stroke": "#6272A4"},
-      "warning":   {"fill": "#4E4534", "stroke": "#F1FA8C"},
-      "danger":    {"fill": "#4E3038", "stroke": "#FF5555"},
-      "accent":    {"fill": "#4E3A50", "stroke": "#FF79C6", "font": "#FF9ED2"}
+      "primary": {
+        "fill": "#44475A",
+        "stroke": "#BD93F9"
+      },
+      "success": {
+        "fill": "#2E4239",
+        "stroke": "#50FA7B"
+      },
+      "info": {
+        "fill": "#3A4B5E",
+        "stroke": "#8BE9FD"
+      },
+      "neutral": {
+        "fill": "#343746",
+        "stroke": "#6272A4"
+      },
+      "warning": {
+        "fill": "#4E4534",
+        "stroke": "#F1FA8C"
+      },
+      "danger": {
+        "fill": "#4E3038",
+        "stroke": "#FF5555"
+      },
+      "accent": {
+        "fill": "#4E3A50",
+        "stroke": "#FF79C6",
+        "font": "#FF9ED2"
+      }
     },
-    "caption": {"bg": "#343746", "stroke": "#44475A", "color": "#6272A4"}
+    "caption": {
+      "bg": "#343746",
+      "stroke": "#44475A",
+      "color": "#6272A4"
+    }
   },
   "nord": {
     "label": "Nord 冷色北欧",
-    "bg": "#2E3440", "titleColor": "#ECEFF4", "textColor": "#ECEFF4", "mutedColor": "#7B88A1",
-    "fontFamily": "Helvetica", "fontSize": 12, "titleSize": 20,
-    "radius": 6, "strokeWidth": 1.5,
-    "edgeColor": "#88C0D0", "edgeWidth": 1.5, "dashedColor": "#B48EAD",
+    "bg": "#2E3440",
+    "titleColor": "#ECEFF4",
+    "textColor": "#ECEFF4",
+    "mutedColor": "#7B88A1",
+    "fontFamily": "Helvetica",
+    "fontSize": 12,
+    "titleSize": 20,
+    "radius": 6,
+    "strokeWidth": 1.5,
+    "edgeColor": "#88C0D0",
+    "edgeWidth": 1.5,
+    "dashedColor": "#B48EAD",
     "edgeLabelColor": "#7B88A1",
     "roles": {
-      "primary":   {"fill": "#3B4252", "stroke": "#88C0D0"},
-      "success":   {"fill": "#3B4A42", "stroke": "#A3BE8C"},
-      "info":      {"fill": "#3B4459", "stroke": "#81A1C1"},
-      "neutral":   {"fill": "#3B4252", "stroke": "#4C566A"},
-      "warning":   {"fill": "#4E4437", "stroke": "#EBCB8B"},
-      "danger":    {"fill": "#4E3B3B", "stroke": "#BF616A"},
-      "accent":    {"fill": "#43394C", "stroke": "#B48EAD"}
+      "primary": {
+        "fill": "#3B4252",
+        "stroke": "#88C0D0"
+      },
+      "success": {
+        "fill": "#3B4A42",
+        "stroke": "#A3BE8C"
+      },
+      "info": {
+        "fill": "#3B4459",
+        "stroke": "#81A1C1"
+      },
+      "neutral": {
+        "fill": "#3B4252",
+        "stroke": "#4C566A"
+      },
+      "warning": {
+        "fill": "#4E4437",
+        "stroke": "#EBCB8B"
+      },
+      "danger": {
+        "fill": "#4E3B3B",
+        "stroke": "#BF616A"
+      },
+      "accent": {
+        "fill": "#43394C",
+        "stroke": "#B48EAD"
+      }
     },
-    "caption": {"bg": "#3B4252", "stroke": "#4C566A", "color": "#7B88A1"}
+    "caption": {
+      "bg": "#3B4252",
+      "stroke": "#4C566A",
+      "color": "#7B88A1"
+    }
   },
   "solarized-light": {
     "label": "Solarized Light",
-    "bg": "#FDF6E3", "titleColor": "#073642", "textColor": "#073642", "mutedColor": "#93A1A1",
-    "fontFamily": "Helvetica", "fontSize": 12, "titleSize": 20,
-    "radius": 6, "strokeWidth": 1.3,
-    "edgeColor": "#586E75", "edgeWidth": 1.3, "dashedColor": "#268BD2",
+    "bg": "#FDF6E3",
+    "titleColor": "#073642",
+    "textColor": "#073642",
+    "mutedColor": "#93A1A1",
+    "fontFamily": "Helvetica",
+    "fontSize": 12,
+    "titleSize": 20,
+    "radius": 6,
+    "strokeWidth": 1.3,
+    "edgeColor": "#586E75",
+    "edgeWidth": 1.3,
+    "dashedColor": "#268BD2",
     "edgeLabelColor": "#93A1A1",
     "roles": {
-      "primary":   {"fill": "#EEE8D5", "stroke": "#268BD2"},
-      "success":   {"fill": "#E9ECD9", "stroke": "#859900"},
-      "info":      {"fill": "#E4EBE9", "stroke": "#2AA198"},
-      "neutral":   {"fill": "#EEE8D5", "stroke": "#93A1A1"},
-      "warning":   {"fill": "#F2E8D2", "stroke": "#B58900"},
-      "danger":    {"fill": "#F2DCD5", "stroke": "#CB4B16"},
-      "accent":    {"fill": "#EBDCE6", "stroke": "#D33682"}
+      "primary": {
+        "fill": "#EEE8D5",
+        "stroke": "#268BD2"
+      },
+      "success": {
+        "fill": "#E9ECD9",
+        "stroke": "#859900"
+      },
+      "info": {
+        "fill": "#E4EBE9",
+        "stroke": "#2AA198"
+      },
+      "neutral": {
+        "fill": "#EEE8D5",
+        "stroke": "#93A1A1"
+      },
+      "warning": {
+        "fill": "#F2E8D2",
+        "stroke": "#B58900"
+      },
+      "danger": {
+        "fill": "#F2DCD5",
+        "stroke": "#CB4B16"
+      },
+      "accent": {
+        "fill": "#EBDCE6",
+        "stroke": "#D33682"
+      }
     },
-    "caption": {"bg": "#EEE8D5", "stroke": "#C9C4AB", "color": "#586E75"}
+    "caption": {
+      "bg": "#EEE8D5",
+      "stroke": "#C9C4AB",
+      "color": "#586E75"
+    }
   },
   "forest": {
     "label": "森林绿（浅底）",
-    "bg": "#F0F5EF", "titleColor": "#1F3D2B", "textColor": "#1F3D2B", "mutedColor": "#6E8B7B",
-    "fontFamily": "Helvetica", "fontSize": 12, "titleSize": 20,
-    "radius": 12, "strokeWidth": 1.5,
-    "edgeColor": "#4E6E5A", "edgeWidth": 1.5, "dashedColor": "#88B096",
+    "bg": "#F0F5EF",
+    "titleColor": "#1F3D2B",
+    "textColor": "#1F3D2B",
+    "mutedColor": "#6E8B7B",
+    "fontFamily": "Helvetica",
+    "fontSize": 12,
+    "titleSize": 20,
+    "radius": 12,
+    "strokeWidth": 1.5,
+    "edgeColor": "#4E6E5A",
+    "edgeWidth": 1.5,
+    "dashedColor": "#88B096",
     "edgeLabelColor": "#6E8B7B",
     "roles": {
-      "primary":   {"fill": "#2E5E3E", "stroke": "#2E5E3E", "font": "#FFFFFF"},
-      "success":   {"fill": "#D8ECD8", "stroke": "#6FA96F"},
-      "info":      {"fill": "#DCE9E2", "stroke": "#5E9480"},
-      "neutral":   {"fill": "#E4EAE0", "stroke": "#9AAF9F"},
-      "warning":   {"fill": "#F2EAD4", "stroke": "#BFA04E"},
-      "danger":    {"fill": "#F0DCD4", "stroke": "#B96A50"},
-      "accent":    {"fill": "#E0E2D4", "stroke": "#8A9440"}
+      "primary": {
+        "fill": "#2E5E3E",
+        "stroke": "#2E5E3E",
+        "font": "#FFFFFF"
+      },
+      "success": {
+        "fill": "#D8ECD8",
+        "stroke": "#6FA96F"
+      },
+      "info": {
+        "fill": "#DCE9E2",
+        "stroke": "#5E9480"
+      },
+      "neutral": {
+        "fill": "#E4EAE0",
+        "stroke": "#9AAF9F"
+      },
+      "warning": {
+        "fill": "#F2EAD4",
+        "stroke": "#BFA04E"
+      },
+      "danger": {
+        "fill": "#F0DCD4",
+        "stroke": "#B96A50"
+      },
+      "accent": {
+        "fill": "#E0E2D4",
+        "stroke": "#8A9440"
+      }
     },
-    "caption": {"bg": "#E2E9DF", "stroke": "#B8C8B8", "color": "#4E6E5A"}
+    "caption": {
+      "bg": "#E2E9DF",
+      "stroke": "#B8C8B8",
+      "color": "#4E6E5A"
+    }
   },
   "ocean-deep": {
     "label": "深海青蓝",
-    "bg": "#0B2E3D", "titleColor": "#E4F4FA", "textColor": "#E4F4FA", "mutedColor": "#7FAFC4",
-    "fontFamily": "Helvetica", "fontSize": 12, "titleSize": 20,
-    "radius": 8, "strokeWidth": 1.5,
-    "edgeColor": "#4FB3D9", "edgeWidth": 1.5, "dashedColor": "#6FD0C7",
+    "bg": "#0B2E3D",
+    "titleColor": "#E4F4FA",
+    "textColor": "#E4F4FA",
+    "mutedColor": "#7FAFC4",
+    "fontFamily": "Helvetica",
+    "fontSize": 12,
+    "titleSize": 20,
+    "radius": 8,
+    "strokeWidth": 1.5,
+    "edgeColor": "#4FB3D9",
+    "edgeWidth": 1.5,
+    "dashedColor": "#6FD0C7",
     "edgeLabelColor": "#7FAFC4",
     "roles": {
-      "primary":   {"fill": "#124E66", "stroke": "#4FB3D9"},
-      "success":   {"fill": "#0E4A44", "stroke": "#4FC9B0"},
-      "info":      {"fill": "#143D5C", "stroke": "#5E93D9"},
-      "neutral":   {"fill": "#0E3A4C", "stroke": "#3E6E82"},
-      "warning":   {"fill": "#4E4212", "stroke": "#D9C04F"},
-      "danger":    {"fill": "#4E2212", "stroke": "#D97A4F"},
-      "accent":    {"fill": "#1A4E3D", "stroke": "#6FD0C7", "font": "#A2E8DB"}
+      "primary": {
+        "fill": "#124E66",
+        "stroke": "#4FB3D9"
+      },
+      "success": {
+        "fill": "#0E4A44",
+        "stroke": "#4FC9B0"
+      },
+      "info": {
+        "fill": "#143D5C",
+        "stroke": "#5E93D9"
+      },
+      "neutral": {
+        "fill": "#0E3A4C",
+        "stroke": "#3E6E82"
+      },
+      "warning": {
+        "fill": "#4E4212",
+        "stroke": "#D9C04F"
+      },
+      "danger": {
+        "fill": "#4E2212",
+        "stroke": "#D97A4F"
+      },
+      "accent": {
+        "fill": "#1A4E3D",
+        "stroke": "#6FD0C7",
+        "font": "#A2E8DB"
+      }
     },
-    "caption": {"bg": "#0E3A4C", "stroke": "#2E5E72", "color": "#7FAFC4"}
+    "caption": {
+      "bg": "#0E3A4C",
+      "stroke": "#2E5E72",
+      "color": "#7FAFC4"
+    }
   },
   "sakura": {
     "label": "樱花粉（浅粉纸感）",
-    "bg": "#FBF1F3", "titleColor": "#4A2B33", "textColor": "#4A2B33", "mutedColor": "#B08A94",
-    "fontFamily": "Helvetica", "fontSize": 12, "titleSize": 20,
-    "radius": 14, "strokeWidth": 1.5,
-    "edgeColor": "#9E6E7A", "edgeWidth": 1.5, "dashedColor": "#C99EB8",
+    "bg": "#FBF1F3",
+    "titleColor": "#4A2B33",
+    "textColor": "#4A2B33",
+    "mutedColor": "#B08A94",
+    "fontFamily": "Helvetica",
+    "fontSize": 12,
+    "titleSize": 20,
+    "radius": 14,
+    "strokeWidth": 1.5,
+    "edgeColor": "#9E6E7A",
+    "edgeWidth": 1.5,
+    "dashedColor": "#C99EB8",
     "edgeLabelColor": "#B08A94",
     "roles": {
-      "primary":   {"fill": "#F9E0E8", "stroke": "#D98BA6"},
-      "success":   {"fill": "#E5F0DF", "stroke": "#93B87E"},
-      "info":      {"fill": "#E3EEF6", "stroke": "#8AABCC"},
-      "neutral":   {"fill": "#F4E6E9", "stroke": "#C9A8B2"},
-      "warning":   {"fill": "#FAEBD7", "stroke": "#D9A878"},
-      "danger":    {"fill": "#F6DCD6", "stroke": "#C97A66"},
-      "accent":    {"fill": "#FBEAF2", "stroke": "#E092BC", "font": "#B05A85"}
+      "primary": {
+        "fill": "#F9E0E8",
+        "stroke": "#D98BA6"
+      },
+      "success": {
+        "fill": "#E5F0DF",
+        "stroke": "#93B87E"
+      },
+      "info": {
+        "fill": "#E3EEF6",
+        "stroke": "#8AABCC"
+      },
+      "neutral": {
+        "fill": "#F4E6E9",
+        "stroke": "#C9A8B2"
+      },
+      "warning": {
+        "fill": "#FAEBD7",
+        "stroke": "#D9A878"
+      },
+      "danger": {
+        "fill": "#F6DCD6",
+        "stroke": "#C97A66"
+      },
+      "accent": {
+        "fill": "#FBEAF2",
+        "stroke": "#E092BC",
+        "font": "#B05A85"
+      }
     },
-    "caption": {"bg": "#F4E4E8", "stroke": "#D9BEC6", "color": "#9E6E7A"}
+    "caption": {
+      "bg": "#F4E4E8",
+      "stroke": "#D9BEC6",
+      "color": "#9E6E7A"
+    }
   },
   "candy-pastel": {
     "label": "糖果粉彩（高饱和马卡龙）",
-    "bg": "#FFFDF7", "titleColor": "#3A3630", "textColor": "#3A3630", "mutedColor": "#A09A8C",
-    "fontFamily": "Helvetica", "fontSize": 12, "titleSize": 20,
-    "radius": 16, "strokeWidth": 2,
-    "edgeColor": "#8A8478", "edgeWidth": 2, "dashedColor": "#B8A9E0",
+    "bg": "#FFFDF7",
+    "titleColor": "#3A3630",
+    "textColor": "#3A3630",
+    "mutedColor": "#A09A8C",
+    "fontFamily": "Helvetica",
+    "fontSize": 12,
+    "titleSize": 20,
+    "radius": 16,
+    "strokeWidth": 2,
+    "edgeColor": "#8A8478",
+    "edgeWidth": 2,
+    "dashedColor": "#B8A9E0",
     "edgeLabelColor": "#A09A8C",
     "roles": {
-      "primary":   {"fill": "#D6E4FF", "stroke": "#7A9EE8"},
-      "success":   {"fill": "#D8F5D8", "stroke": "#7ECF7E"},
-      "info":      {"fill": "#FFF3D1", "stroke": "#E8C154"},
-      "neutral":   {"fill": "#F0EDE4", "stroke": "#B5AFA0"},
-      "warning":   {"fill": "#FFE4D1", "stroke": "#F0A060"},
-      "danger":    {"fill": "#FFD9D9", "stroke": "#E87A7A"},
-      "accent":    {"fill": "#EBDBFF", "stroke": "#A88AE8", "font": "#7A5CC9"}
+      "primary": {
+        "fill": "#D6E4FF",
+        "stroke": "#7A9EE8"
+      },
+      "success": {
+        "fill": "#D8F5D8",
+        "stroke": "#7ECF7E"
+      },
+      "info": {
+        "fill": "#FFF3D1",
+        "stroke": "#E8C154"
+      },
+      "neutral": {
+        "fill": "#F0EDE4",
+        "stroke": "#B5AFA0"
+      },
+      "warning": {
+        "fill": "#FFE4D1",
+        "stroke": "#F0A060"
+      },
+      "danger": {
+        "fill": "#FFD9D9",
+        "stroke": "#E87A7A"
+      },
+      "accent": {
+        "fill": "#EBDBFF",
+        "stroke": "#A88AE8",
+        "font": "#7A5CC9"
+      }
     },
-    "caption": {"bg": "#F0EDE4", "stroke": "#CCC6B5", "color": "#8A8478"}
+    "caption": {
+      "bg": "#F0EDE4",
+      "stroke": "#CCC6B5",
+      "color": "#8A8478"
+    }
   },
   "sunset-warm": {
     "label": "落日暖橙",
-    "bg": "#FDF6EF", "titleColor": "#3D2B1F", "textColor": "#3D2B1F", "mutedColor": "#B08F76",
-    "fontFamily": "Helvetica", "fontSize": 12, "titleSize": 20,
-    "radius": 10, "strokeWidth": 1.5,
-    "edgeColor": "#C96F3A", "edgeWidth": 1.5, "dashedColor": "#E0A87A",
+    "bg": "#FDF6EF",
+    "titleColor": "#3D2B1F",
+    "textColor": "#3D2B1F",
+    "mutedColor": "#B08F76",
+    "fontFamily": "Helvetica",
+    "fontSize": 12,
+    "titleSize": 20,
+    "radius": 10,
+    "strokeWidth": 1.5,
+    "edgeColor": "#C96F3A",
+    "edgeWidth": 1.5,
+    "dashedColor": "#E0A87A",
     "edgeLabelColor": "#B08F76",
     "roles": {
-      "primary":   {"fill": "#E8722E", "stroke": "#C96F3A", "font": "#FFFFFF"},
-      "success":   {"fill": "#E4EBD4", "stroke": "#93A860"},
-      "info":      {"fill": "#FAE8D4", "stroke": "#D9A860"},
-      "neutral":   {"fill": "#F2E6D8", "stroke": "#C4A88C"},
-      "warning":   {"fill": "#FBE0B8", "stroke": "#D9A040"},
-      "danger":    {"fill": "#F5D4C8", "stroke": "#C96A4A"},
-      "accent":    {"fill": "#FAE3CE", "stroke": "#E0925E", "font": "#A85A2A"}
+      "primary": {
+        "fill": "#E8722E",
+        "stroke": "#C96F3A",
+        "font": "#FFFFFF"
+      },
+      "success": {
+        "fill": "#E4EBD4",
+        "stroke": "#93A860"
+      },
+      "info": {
+        "fill": "#FAE8D4",
+        "stroke": "#D9A860"
+      },
+      "neutral": {
+        "fill": "#F2E6D8",
+        "stroke": "#C4A88C"
+      },
+      "warning": {
+        "fill": "#FBE0B8",
+        "stroke": "#D9A040"
+      },
+      "danger": {
+        "fill": "#F5D4C8",
+        "stroke": "#C96A4A"
+      },
+      "accent": {
+        "fill": "#FAE3CE",
+        "stroke": "#E0925E",
+        "font": "#A85A2A"
+      }
     },
-    "caption": {"bg": "#F2E4D4", "stroke": "#D9C0A5", "color": "#A8794F"}
+    "caption": {
+      "bg": "#F2E4D4",
+      "stroke": "#D9C0A5",
+      "color": "#A8794F"
+    }
   },
   "terracotta": {
     "label": "陶土大地色",
-    "bg": "#F4EBE1", "titleColor": "#4A3428", "textColor": "#4A3428", "mutedColor": "#A08A78",
-    "fontFamily": "Helvetica", "fontSize": 12, "titleSize": 20,
-    "radius": 6, "strokeWidth": 1.5,
-    "edgeColor": "#8A6E58", "edgeWidth": 1.5, "dashedColor": "#BCA088",
+    "bg": "#F4EBE1",
+    "titleColor": "#4A3428",
+    "textColor": "#4A3428",
+    "mutedColor": "#A08A78",
+    "fontFamily": "Helvetica",
+    "fontSize": 12,
+    "titleSize": 20,
+    "radius": 6,
+    "strokeWidth": 1.5,
+    "edgeColor": "#8A6E58",
+    "edgeWidth": 1.5,
+    "dashedColor": "#BCA088",
     "edgeLabelColor": "#A08A78",
     "roles": {
-      "primary":   {"fill": "#C1653A", "stroke": "#A85530", "font": "#FFFFFF"},
-      "success":   {"fill": "#DFE3CB", "stroke": "#8E9860"},
-      "info":      {"fill": "#E7DDD0", "stroke": "#A89580"},
-      "neutral":   {"fill": "#EDE3D5", "stroke": "#BCA88F"},
-      "warning":   {"fill": "#EFD9B8", "stroke": "#C49450"},
-      "danger":    {"fill": "#EBD0C4", "stroke": "#B06A4E"},
-      "accent":    {"fill": "#E3C8B0", "stroke": "#B8865E", "font": "#6E4E30"}
+      "primary": {
+        "fill": "#C1653A",
+        "stroke": "#A85530",
+        "font": "#FFFFFF"
+      },
+      "success": {
+        "fill": "#DFE3CB",
+        "stroke": "#8E9860"
+      },
+      "info": {
+        "fill": "#E7DDD0",
+        "stroke": "#A89580"
+      },
+      "neutral": {
+        "fill": "#EDE3D5",
+        "stroke": "#BCA88F"
+      },
+      "warning": {
+        "fill": "#EFD9B8",
+        "stroke": "#C49450"
+      },
+      "danger": {
+        "fill": "#EBD0C4",
+        "stroke": "#B06A4E"
+      },
+      "accent": {
+        "fill": "#E3C8B0",
+        "stroke": "#B8865E",
+        "font": "#6E4E30"
+      }
     },
-    "caption": {"bg": "#E9DCCB", "stroke": "#C9B49A", "color": "#7A624C"}
+    "caption": {
+      "bg": "#E9DCCB",
+      "stroke": "#C9B49A",
+      "color": "#7A624C"
+    }
   },
   "retro-80s": {
     "label": "复古80年代（蒸汽波）",
-    "bg": "#2B1055", "titleColor": "#FFE9F2", "textColor": "#FFE9F2", "mutedColor": "#B89AD9",
-    "fontFamily": "Consolas", "fontSize": 12, "titleSize": 22,
-    "radius": 6, "strokeWidth": 2,
-    "edgeColor": "#FF71CE", "edgeWidth": 1.8, "dashedColor": "#01CDCD",
+    "bg": "#2B1055",
+    "titleColor": "#FFE9F2",
+    "textColor": "#FFE9F2",
+    "mutedColor": "#B89AD9",
+    "fontFamily": "Consolas",
+    "fontSize": 12,
+    "titleSize": 22,
+    "radius": 6,
+    "strokeWidth": 2,
+    "edgeColor": "#FF71CE",
+    "edgeWidth": 1.8,
+    "dashedColor": "#01CDCD",
     "edgeLabelColor": "#B89AD9",
     "roles": {
-      "primary":   {"fill": "#44248C", "stroke": "#FF71CE"},
-      "success":   {"fill": "#1E5E4A", "stroke": "#05FFA1"},
-      "info":      {"fill": "#0F4E6E", "stroke": "#01CDCD"},
-      "neutral":   {"fill": "#3A2A6E", "stroke": "#6E5AA8"},
-      "warning":   {"fill": "#5E4A1E", "stroke": "#FFD319"},
-      "danger":    {"fill": "#5E1E3A", "stroke": "#FF2079"},
-      "accent":    {"fill": "#5E1E3A", "stroke": "#FF2079", "font": "#FF9EC4"}
+      "primary": {
+        "fill": "#44248C",
+        "stroke": "#FF71CE"
+      },
+      "success": {
+        "fill": "#1E5E4A",
+        "stroke": "#05FFA1"
+      },
+      "info": {
+        "fill": "#0F4E6E",
+        "stroke": "#01CDCD"
+      },
+      "neutral": {
+        "fill": "#3A2A6E",
+        "stroke": "#6E5AA8"
+      },
+      "warning": {
+        "fill": "#5E4A1E",
+        "stroke": "#FFD319"
+      },
+      "danger": {
+        "fill": "#5E1E3A",
+        "stroke": "#FF2079"
+      },
+      "accent": {
+        "fill": "#5E1E3A",
+        "stroke": "#FF2079",
+        "font": "#FF9EC4"
+      }
     },
-    "caption": {"bg": "#3A2A6E", "stroke": "#6E5AA8", "color": "#B89AD9"}
+    "caption": {
+      "bg": "#3A2A6E",
+      "stroke": "#6E5AA8",
+      "color": "#B89AD9"
+    }
   },
   "lego": {
     "label": "积木乐高（粗描边亮色块）",
-    "bg": "#FFF8E7", "titleColor": "#1A1A1A", "textColor": "#1A1A1A", "mutedColor": "#7A7364",
-    "fontFamily": "Verdana", "fontSize": 12, "titleSize": 20,
-    "radius": 0, "strokeWidth": 2.5,
-    "edgeColor": "#1A1A1A", "edgeWidth": 2, "dashedColor": "#8A8378",
+    "bg": "#FFF8E7",
+    "titleColor": "#1A1A1A",
+    "textColor": "#1A1A1A",
+    "mutedColor": "#7A7364",
+    "fontFamily": "Verdana",
+    "fontSize": 12,
+    "titleSize": 20,
+    "radius": 0,
+    "strokeWidth": 2.5,
+    "edgeColor": "#1A1A1A",
+    "edgeWidth": 2,
+    "dashedColor": "#8A8378",
     "edgeLabelColor": "#7A7364",
     "roles": {
-      "primary":   {"fill": "#F5C518", "stroke": "#1A1A1A"},
-      "success":   {"fill": "#7EC850", "stroke": "#1A1A1A"},
-      "info":      {"fill": "#4FA3E8", "stroke": "#1A1A1A"},
-      "neutral":   {"fill": "#E8E2D0", "stroke": "#8A8378"},
-      "warning":   {"fill": "#F58A3C", "stroke": "#1A1A1A"},
-      "danger":    {"fill": "#E85050", "stroke": "#1A1A1A"},
-      "accent":    {"fill": "#C05CE8", "stroke": "#1A1A1A", "font": "#FFFFFF"}
+      "primary": {
+        "fill": "#F5C518",
+        "stroke": "#1A1A1A",
+        "font": "#1A1A1A"
+      },
+      "success": {
+        "fill": "#7EC850",
+        "stroke": "#1A1A1A",
+        "font": "#1A1A1A"
+      },
+      "info": {
+        "fill": "#4FA3E8",
+        "stroke": "#1A1A1A",
+        "font": "#FFFFFF"
+      },
+      "neutral": {
+        "fill": "#E8E2D0",
+        "stroke": "#8A8378"
+      },
+      "warning": {
+        "fill": "#F58A3C",
+        "stroke": "#1A1A1A",
+        "font": "#1A1A1A"
+      },
+      "danger": {
+        "fill": "#E85050",
+        "stroke": "#1A1A1A",
+        "font": "#FFFFFF"
+      },
+      "accent": {
+        "fill": "#C05CE8",
+        "stroke": "#1A1A1A",
+        "font": "#FFFFFF"
+      }
     },
-    "caption": {"bg": "#F0E8D0", "stroke": "#B5AC94", "color": "#5A5444"}
+    "caption": {
+      "bg": "#F0E8D0",
+      "stroke": "#B5AC94",
+      "color": "#5A5444"
+    }
   },
   "chalkboard": {
     "label": "黑板粉笔",
-    "bg": "#2A3B35", "titleColor": "#F5F1E6", "textColor": "#F5F1E6", "mutedColor": "#A8C0B4",
-    "fontFamily": "Comic Sans MS", "fontSize": 12, "titleSize": 22,
-    "radius": 4, "strokeWidth": 1.8, "sketch": true,
-    "edgeColor": "#F5F1E6", "edgeWidth": 1.5, "dashedColor": "#F5DFA8",
+    "bg": "#2A3B35",
+    "titleColor": "#F5F1E6",
+    "textColor": "#F5F1E6",
+    "mutedColor": "#A8C0B4",
+    "fontFamily": "Comic Sans MS",
+    "fontSize": 12,
+    "titleSize": 22,
+    "radius": 4,
+    "strokeWidth": 1.8,
+    "sketch": true,
+    "edgeColor": "#F5F1E6",
+    "edgeWidth": 1.5,
+    "dashedColor": "#F5DFA8",
     "edgeLabelColor": "#A8C0B4",
     "roles": {
-      "primary":   {"fill": "#35524A", "stroke": "#F5F1E6"},
-      "success":   {"fill": "#33503C", "stroke": "#B8E8B0"},
-      "info":      {"fill": "#2E4A56", "stroke": "#A8D8E8"},
-      "neutral":   {"fill": "#31423C", "stroke": "#7A9A8C"},
-      "warning":   {"fill": "#4A4430", "stroke": "#F5DFA8"},
-      "danger":    {"fill": "#4A3230", "stroke": "#E8A8A0"},
-      "accent":    {"fill": "#3E3247", "stroke": "#D0B0E8", "font": "#E8D0F5"}
+      "primary": {
+        "fill": "#35524A",
+        "stroke": "#F5F1E6"
+      },
+      "success": {
+        "fill": "#33503C",
+        "stroke": "#B8E8B0"
+      },
+      "info": {
+        "fill": "#2E4A56",
+        "stroke": "#A8D8E8"
+      },
+      "neutral": {
+        "fill": "#31423C",
+        "stroke": "#7A9A8C"
+      },
+      "warning": {
+        "fill": "#4A4430",
+        "stroke": "#F5DFA8"
+      },
+      "danger": {
+        "fill": "#4A3230",
+        "stroke": "#E8A8A0"
+      },
+      "accent": {
+        "fill": "#3E3247",
+        "stroke": "#D0B0E8",
+        "font": "#E8D0F5"
+      }
     },
-    "caption": {"bg": "#31423C", "stroke": "#5A7A6E", "color": "#A8C0B4"}
+    "caption": {
+      "bg": "#31423C",
+      "stroke": "#5A7A6E",
+      "color": "#A8C0B4"
+    }
   },
   "brutalist": {
     "label": "粗野主义（超粗边框高对比）",
-    "bg": "#F5F5F0", "titleColor": "#000000", "textColor": "#000000", "mutedColor": "#555555",
-    "fontFamily": "Arial Black", "fontSize": 12, "titleSize": 24,
-    "radius": 0, "strokeWidth": 3,
-    "edgeColor": "#000000", "edgeWidth": 2.5, "dashedColor": "#888888",
+    "bg": "#F5F5F0",
+    "titleColor": "#000000",
+    "textColor": "#000000",
+    "mutedColor": "#555555",
+    "fontFamily": "Arial Black",
+    "fontSize": 12,
+    "titleSize": 24,
+    "radius": 0,
+    "strokeWidth": 3,
+    "edgeColor": "#000000",
+    "edgeWidth": 2.5,
+    "dashedColor": "#888888",
     "edgeLabelColor": "#000000",
     "roles": {
-      "primary":   {"fill": "#FFEA00", "stroke": "#000000"},
-      "success":   {"fill": "#00E87A", "stroke": "#000000"},
-      "info":      {"fill": "#5EC8FF", "stroke": "#000000"},
-      "neutral":   {"fill": "#FFFFFF", "stroke": "#000000"},
-      "warning":   {"fill": "#FF8A00", "stroke": "#000000"},
-      "danger":    {"fill": "#FF4A4A", "stroke": "#000000"},
-      "accent":    {"fill": "#C05CFF", "stroke": "#000000", "font": "#FFFFFF"}
+      "primary": {
+        "fill": "#FFEA00",
+        "stroke": "#000000"
+      },
+      "success": {
+        "fill": "#00E87A",
+        "stroke": "#000000"
+      },
+      "info": {
+        "fill": "#5EC8FF",
+        "stroke": "#000000"
+      },
+      "neutral": {
+        "fill": "#FFFFFF",
+        "stroke": "#000000"
+      },
+      "warning": {
+        "fill": "#FF8A00",
+        "stroke": "#000000"
+      },
+      "danger": {
+        "fill": "#FF4A4A",
+        "stroke": "#000000"
+      },
+      "accent": {
+        "fill": "#C05CFF",
+        "stroke": "#000000",
+        "font": "#FFFFFF"
+      }
     },
-    "caption": {"bg": "#000000", "stroke": "#000000", "color": "#FFFFFF"}
+    "caption": {
+      "bg": "#000000",
+      "stroke": "#000000",
+      "color": "#FFFFFF"
+    }
   },
   "glassmorphism": {
     "label": "磨砂玻璃（渐变浅底半透明）",
-    "bg": "#EAF0F8", "titleColor": "#1F2A44", "textColor": "#1F2A44", "mutedColor": "#8A94A8",
-    "fontFamily": "Helvetica", "fontSize": 12, "titleSize": 20,
-    "radius": 16, "strokeWidth": 1.2, "fillOpacity": 45,
-    "edgeColor": "#5E7BAE", "edgeWidth": 1.5, "dashedColor": "#9EB4D9",
+    "bg": "#EAF0F8",
+    "titleColor": "#1F2A44",
+    "textColor": "#1F2A44",
+    "mutedColor": "#8A94A8",
+    "fontFamily": "Helvetica",
+    "fontSize": 12,
+    "titleSize": 20,
+    "radius": 16,
+    "strokeWidth": 1.2,
+    "fillOpacity": 45,
+    "edgeColor": "#5E7BAE",
+    "edgeWidth": 1.5,
+    "dashedColor": "#9EB4D9",
     "edgeLabelColor": "#8A94A8",
     "roles": {
-      "primary":   {"fill": "#7AA8E8", "stroke": "#FFFFFF"},
-      "success":   {"fill": "#7EC8A0", "stroke": "#FFFFFF"},
-      "info":      {"fill": "#E8B87A", "stroke": "#FFFFFF"},
-      "neutral":   {"fill": "#B0BCCF", "stroke": "#FFFFFF"},
-      "warning":   {"fill": "#E89E5E", "stroke": "#FFFFFF"},
-      "danger":    {"fill": "#E87A7A", "stroke": "#FFFFFF"},
-      "accent":    {"fill": "#B48AE8", "stroke": "#FFFFFF", "font": "#3D2A5E"}
+      "primary": {
+        "fill": "#7AA8E8",
+        "stroke": "#FFFFFF"
+      },
+      "success": {
+        "fill": "#7EC8A0",
+        "stroke": "#FFFFFF"
+      },
+      "info": {
+        "fill": "#E8B87A",
+        "stroke": "#FFFFFF"
+      },
+      "neutral": {
+        "fill": "#B0BCCF",
+        "stroke": "#FFFFFF"
+      },
+      "warning": {
+        "fill": "#E89E5E",
+        "stroke": "#FFFFFF"
+      },
+      "danger": {
+        "fill": "#E87A7A",
+        "stroke": "#FFFFFF"
+      },
+      "accent": {
+        "fill": "#B48AE8",
+        "stroke": "#FFFFFF",
+        "font": "#3D2A5E"
+      }
     },
-    "caption": {"bg": "#DDE5F0", "stroke": "#FFFFFF", "color": "#5E7BAE"}
+    "caption": {
+      "bg": "#DDE5F0",
+      "stroke": "#FFFFFF",
+      "color": "#5E7BAE"
+    }
   },
   "gradient-modern": {
     "label": "现代渐变圆角（产品发布会风）",
-    "bg": "#FFFFFF", "titleColor": "#111111", "textColor": "#111111", "mutedColor": "#8E8E93",
-    "fontFamily": "Helvetica", "fontSize": 12, "titleSize": 22,
-    "radius": 18, "strokeWidth": 0,
-    "edgeColor": "#B0B4BC", "edgeWidth": 1.5, "dashedColor": "#C8CCD4",
+    "bg": "#FFFFFF",
+    "titleColor": "#111111",
+    "textColor": "#111111",
+    "mutedColor": "#8E8E93",
+    "fontFamily": "Helvetica",
+    "fontSize": 12,
+    "titleSize": 22,
+    "radius": 18,
+    "strokeWidth": 0,
+    "edgeColor": "#B0B4BC",
+    "edgeWidth": 1.5,
+    "dashedColor": "#C8CCD4",
     "edgeLabelColor": "#8E8E93",
     "roles": {
-      "primary":   {"fill": "#0A84FF", "stroke": "none", "font": "#FFFFFF"},
-      "success":   {"fill": "#30D158", "stroke": "none", "font": "#FFFFFF"},
-      "info":      {"fill": "#FF9F0A", "stroke": "none", "font": "#FFFFFF"},
-      "neutral":   {"fill": "#F2F2F7", "stroke": "none", "font": "#1C1C1E"},
-      "warning":   {"fill": "#FFD60A", "stroke": "none", "font": "#3A3000"},
-      "danger":    {"fill": "#FF453A", "stroke": "none", "font": "#FFFFFF"},
-      "accent":    {"fill": "#BF5AF2", "stroke": "none", "font": "#FFFFFF"}
+      "primary": {
+        "fill": "#0A84FF",
+        "stroke": "none",
+        "font": "#FFFFFF"
+      },
+      "success": {
+        "fill": "#30D158",
+        "stroke": "none",
+        "font": "#FFFFFF"
+      },
+      "info": {
+        "fill": "#FF9F0A",
+        "stroke": "none",
+        "font": "#FFFFFF"
+      },
+      "neutral": {
+        "fill": "#F2F2F7",
+        "stroke": "none",
+        "font": "#1C1C1E"
+      },
+      "warning": {
+        "fill": "#FFD60A",
+        "stroke": "none",
+        "font": "#3A3000"
+      },
+      "danger": {
+        "fill": "#FF453A",
+        "stroke": "none",
+        "font": "#FFFFFF"
+      },
+      "accent": {
+        "fill": "#BF5AF2",
+        "stroke": "none",
+        "font": "#FFFFFF"
+      }
     },
-    "caption": {"bg": "#F2F2F7", "stroke": "none", "color": "#8E8E93"}
+    "caption": {
+      "bg": "#F2F2F7",
+      "stroke": "none",
+      "color": "#8E8E93"
+    }
   },
   "coffee-mocha": {
     "label": "咖啡摩卡",
-    "bg": "#F1EAE2", "titleColor": "#3E2C23", "textColor": "#3E2C23", "mutedColor": "#9C8577",
-    "fontFamily": "Georgia", "fontSize": 12, "titleSize": 20,
-    "radius": 8, "strokeWidth": 1.3,
-    "edgeColor": "#7A5E4E", "edgeWidth": 1.3, "dashedColor": "#B89A85",
+    "bg": "#F1EAE2",
+    "titleColor": "#3E2C23",
+    "textColor": "#3E2C23",
+    "mutedColor": "#9C8577",
+    "fontFamily": "Georgia",
+    "fontSize": 12,
+    "titleSize": 20,
+    "radius": 8,
+    "strokeWidth": 1.3,
+    "edgeColor": "#7A5E4E",
+    "edgeWidth": 1.3,
+    "dashedColor": "#B89A85",
     "edgeLabelColor": "#9C8577",
     "roles": {
-      "primary":   {"fill": "#6F4E37", "stroke": "#5A3E2C", "font": "#F5EFE6"},
-      "success":   {"fill": "#DDE5D0", "stroke": "#8A9A6A"},
-      "info":      {"fill": "#E5DBD0", "stroke": "#A8907A"},
-      "neutral":   {"fill": "#E9E0D6", "stroke": "#B8A392"},
-      "warning":   {"fill": "#F0DCB8", "stroke": "#C0A050"},
-      "danger":    {"fill": "#EBD2C8", "stroke": "#B0705A"},
-      "accent":    {"fill": "#D9B896", "stroke": "#A87E58", "font": "#4A3423"}
+      "primary": {
+        "fill": "#6F4E37",
+        "stroke": "#5A3E2C",
+        "font": "#F5EFE6"
+      },
+      "success": {
+        "fill": "#DDE5D0",
+        "stroke": "#8A9A6A"
+      },
+      "info": {
+        "fill": "#E5DBD0",
+        "stroke": "#A8907A"
+      },
+      "neutral": {
+        "fill": "#E9E0D6",
+        "stroke": "#B8A392"
+      },
+      "warning": {
+        "fill": "#F0DCB8",
+        "stroke": "#C0A050"
+      },
+      "danger": {
+        "fill": "#EBD2C8",
+        "stroke": "#B0705A"
+      },
+      "accent": {
+        "fill": "#D9B896",
+        "stroke": "#A87E58",
+        "font": "#4A3423"
+      }
     },
-    "caption": {"bg": "#E5DACE", "stroke": "#C4B0A0", "color": "#7A5E4E"}
+    "caption": {
+      "bg": "#E5DACE",
+      "stroke": "#C4B0A0",
+      "color": "#7A5E4E"
+    }
   },
   "newsprint": {
     "label": "报纸印刷（衬线+网点灰）",
-    "bg": "#F7F5F0", "titleColor": "#1A1A1A", "textColor": "#1A1A1A", "mutedColor": "#777777",
-    "fontFamily": "Georgia", "fontSize": 12, "titleSize": 22,
-    "radius": 0, "strokeWidth": 1.2,
-    "edgeColor": "#333333", "edgeWidth": 1.2, "dashedColor": "#999999",
+    "bg": "#F7F5F0",
+    "titleColor": "#1A1A1A",
+    "textColor": "#1A1A1A",
+    "mutedColor": "#777777",
+    "fontFamily": "Georgia",
+    "fontSize": 12,
+    "titleSize": 22,
+    "radius": 0,
+    "strokeWidth": 1.2,
+    "edgeColor": "#333333",
+    "edgeWidth": 1.2,
+    "dashedColor": "#999999",
     "edgeLabelColor": "#777777",
     "roles": {
-      "primary":   {"fill": "#E8E6E0", "stroke": "#333333"},
-      "success":   {"fill": "#DDDCD4", "stroke": "#555555"},
-      "info":      {"fill": "#EBE9E3", "stroke": "#444444"},
-      "neutral":   {"fill": "#F2F0EA", "stroke": "#888888"},
-      "warning":   {"fill": "#E0DED4", "stroke": "#333333"},
-      "danger":    {"fill": "#D8D6CE", "stroke": "#111111"},
-      "accent":    {"fill": "#1A1A1A", "stroke": "#1A1A1A", "font": "#FFFFFF"}
+      "primary": {
+        "fill": "#E8E6E0",
+        "stroke": "#333333"
+      },
+      "success": {
+        "fill": "#DDDCD4",
+        "stroke": "#555555"
+      },
+      "info": {
+        "fill": "#EBE9E3",
+        "stroke": "#444444"
+      },
+      "neutral": {
+        "fill": "#F2F0EA",
+        "stroke": "#888888"
+      },
+      "warning": {
+        "fill": "#E0DED4",
+        "stroke": "#333333"
+      },
+      "danger": {
+        "fill": "#D8D6CE",
+        "stroke": "#111111"
+      },
+      "accent": {
+        "fill": "#1A1A1A",
+        "stroke": "#1A1A1A",
+        "font": "#FFFFFF"
+      }
     },
-    "caption": {"bg": "#EBE9E3", "stroke": "#AAAAAA", "color": "#555555"}
+    "caption": {
+      "bg": "#EBE9E3",
+      "stroke": "#AAAAAA",
+      "color": "#555555"
+    }
   },
   "grape": {
     "label": "葡萄紫（轻奢紫罗兰）",
-    "bg": "#F6F2FA", "titleColor": "#2E1F45", "textColor": "#2E1F45", "mutedColor": "#9282AB",
-    "fontFamily": "Helvetica", "fontSize": 12, "titleSize": 20,
-    "radius": 10, "strokeWidth": 1.4,
-    "edgeColor": "#6E5A94", "edgeWidth": 1.4, "dashedColor": "#B49AD9",
+    "bg": "#F6F2FA",
+    "titleColor": "#2E1F45",
+    "textColor": "#2E1F45",
+    "mutedColor": "#9282AB",
+    "fontFamily": "Helvetica",
+    "fontSize": 12,
+    "titleSize": 20,
+    "radius": 10,
+    "strokeWidth": 1.4,
+    "edgeColor": "#6E5A94",
+    "edgeWidth": 1.4,
+    "dashedColor": "#B49AD9",
     "edgeLabelColor": "#9282AB",
     "roles": {
-      "primary":   {"fill": "#7C4DBF", "stroke": "#653AA0", "font": "#FFFFFF"},
-      "success":   {"fill": "#DCE8DC", "stroke": "#7AA07A"},
-      "info":      {"fill": "#E0DAF2", "stroke": "#9A8AC9"},
-      "neutral":   {"fill": "#EAE4F0", "stroke": "#B0A0C8"},
-      "warning":   {"fill": "#F2E4C8", "stroke": "#C0A060"},
-      "danger":    {"fill": "#F0D8DC", "stroke": "#B86A7E"},
-      "accent":    {"fill": "#E8D0F2", "stroke": "#A878C9", "font": "#6A3E8E"}
+      "primary": {
+        "fill": "#7C4DBF",
+        "stroke": "#653AA0",
+        "font": "#FFFFFF"
+      },
+      "success": {
+        "fill": "#DCE8DC",
+        "stroke": "#7AA07A"
+      },
+      "info": {
+        "fill": "#E0DAF2",
+        "stroke": "#9A8AC9"
+      },
+      "neutral": {
+        "fill": "#EAE4F0",
+        "stroke": "#B0A0C8"
+      },
+      "warning": {
+        "fill": "#F2E4C8",
+        "stroke": "#C0A060"
+      },
+      "danger": {
+        "fill": "#F0D8DC",
+        "stroke": "#B86A7E"
+      },
+      "accent": {
+        "fill": "#E8D0F2",
+        "stroke": "#A878C9",
+        "font": "#6A3E8E"
+      }
     },
-    "caption": {"bg": "#E8E0F0", "stroke": "#C0B0D8", "color": "#6E5A94"}
+    "caption": {
+      "bg": "#E8E0F0",
+      "stroke": "#C0B0D8",
+      "color": "#6E5A94"
+    }
   },
   "mint-fresh": {
     "label": "薄荷清新",
-    "bg": "#EFFAF5", "titleColor": "#153D2C", "textColor": "#153D2C", "mutedColor": "#6E9C88",
-    "fontFamily": "Helvetica", "fontSize": 12, "titleSize": 20,
-    "radius": 14, "strokeWidth": 1.4,
-    "edgeColor": "#3E8E6E", "edgeWidth": 1.4, "dashedColor": "#88C8AC",
+    "bg": "#EFFAF5",
+    "titleColor": "#153D2C",
+    "textColor": "#153D2C",
+    "mutedColor": "#6E9C88",
+    "fontFamily": "Helvetica",
+    "fontSize": 12,
+    "titleSize": 20,
+    "radius": 14,
+    "strokeWidth": 1.4,
+    "edgeColor": "#3E8E6E",
+    "edgeWidth": 1.4,
+    "dashedColor": "#88C8AC",
     "edgeLabelColor": "#6E9C88",
     "roles": {
-      "primary":   {"fill": "#10B981", "stroke": "#0E9468", "font": "#FFFFFF"},
-      "success":   {"fill": "#D2F2E0", "stroke": "#5EBE8E"},
-      "info":      {"fill": "#D2E8F2", "stroke": "#5E9EBE"},
-      "neutral":   {"fill": "#E0EFE7", "stroke": "#9CBEB0"},
-      "warning":   {"fill": "#FAEFD0", "stroke": "#C8A850"},
-      "danger":    {"fill": "#F8DCD8", "stroke": "#C8786E"},
-      "accent":    {"fill": "#D8F2EA", "stroke": "#48B89A", "font": "#1E6E56"}
+      "primary": {
+        "fill": "#10B981",
+        "stroke": "#0E9468",
+        "font": "#FFFFFF"
+      },
+      "success": {
+        "fill": "#D2F2E0",
+        "stroke": "#5EBE8E"
+      },
+      "info": {
+        "fill": "#D2E8F2",
+        "stroke": "#5E9EBE"
+      },
+      "neutral": {
+        "fill": "#E0EFE7",
+        "stroke": "#9CBEB0"
+      },
+      "warning": {
+        "fill": "#FAEFD0",
+        "stroke": "#C8A850"
+      },
+      "danger": {
+        "fill": "#F8DCD8",
+        "stroke": "#C8786E"
+      },
+      "accent": {
+        "fill": "#D8F2EA",
+        "stroke": "#48B89A",
+        "font": "#1E6E56"
+      }
     },
-    "caption": {"bg": "#E0EFE7", "stroke": "#B0D0C0", "color": "#3E8E6E"}
+    "caption": {
+      "bg": "#E0EFE7",
+      "stroke": "#B0D0C0",
+      "color": "#3E8E6E"
+    }
   },
   "steel-industry": {
     "label": "钢铁工业灰蓝",
-    "bg": "#ECEFF1", "titleColor": "#263238", "textColor": "#263238", "mutedColor": "#78909C",
-    "fontFamily": "Helvetica", "fontSize": 12, "titleSize": 20,
-    "radius": 4, "strokeWidth": 1.6,
-    "edgeColor": "#455A64", "edgeWidth": 1.6, "dashedColor": "#90A4AE",
+    "bg": "#ECEFF1",
+    "titleColor": "#263238",
+    "textColor": "#263238",
+    "mutedColor": "#78909C",
+    "fontFamily": "Helvetica",
+    "fontSize": 12,
+    "titleSize": 20,
+    "radius": 4,
+    "strokeWidth": 1.6,
+    "edgeColor": "#455A64",
+    "edgeWidth": 1.6,
+    "dashedColor": "#90A4AE",
     "edgeLabelColor": "#78909C",
     "roles": {
-      "primary":   {"fill": "#37474F", "stroke": "#263238", "font": "#ECEFF1"},
-      "success":   {"fill": "#CFD8DC", "stroke": "#607D8B"},
-      "info":      {"fill": "#D6E4EC", "stroke": "#546E7A"},
-      "neutral":   {"fill": "#E0E5E8", "stroke": "#90A4AE"},
-      "warning":   {"fill": "#E8DCA8", "stroke": "#9E8A2E"},
-      "danger":    {"fill": "#E8C4BC", "stroke": "#8E4E3E"},
-      "accent":    {"fill": "#B0BEC5", "stroke": "#546E7A", "font": "#263238"}
+      "primary": {
+        "fill": "#37474F",
+        "stroke": "#263238",
+        "font": "#ECEFF1"
+      },
+      "success": {
+        "fill": "#CFD8DC",
+        "stroke": "#607D8B"
+      },
+      "info": {
+        "fill": "#D6E4EC",
+        "stroke": "#546E7A"
+      },
+      "neutral": {
+        "fill": "#E0E5E8",
+        "stroke": "#90A4AE"
+      },
+      "warning": {
+        "fill": "#E8DCA8",
+        "stroke": "#9E8A2E"
+      },
+      "danger": {
+        "fill": "#E8C4BC",
+        "stroke": "#8E4E3E"
+      },
+      "accent": {
+        "fill": "#B0BEC5",
+        "stroke": "#546E7A",
+        "font": "#263238"
+      }
     },
-    "caption": {"bg": "#CFD8DC", "stroke": "#90A4AE", "color": "#455A64"}
+    "caption": {
+      "bg": "#CFD8DC",
+      "stroke": "#90A4AE",
+      "color": "#455A64"
+    }
   },
   "wong-kar-wai": {
     "label": "墨绿霓虹王家卫（暗调复古港风）",
-    "bg": "#12201C", "titleColor": "#E8E4D8", "textColor": "#E8E4D8", "mutedColor": "#7E9A8C",
-    "fontFamily": "Helvetica", "fontSize": 12, "titleSize": 22,
-    "radius": 2, "strokeWidth": 1.5,
-    "edgeColor": "#C9A86A", "edgeWidth": 1.5, "dashedColor": "#5E8E7E",
+    "bg": "#12201C",
+    "titleColor": "#E8E4D8",
+    "textColor": "#E8E4D8",
+    "mutedColor": "#7E9A8C",
+    "fontFamily": "Helvetica",
+    "fontSize": 12,
+    "titleSize": 22,
+    "radius": 2,
+    "strokeWidth": 1.5,
+    "edgeColor": "#C9A86A",
+    "edgeWidth": 1.5,
+    "dashedColor": "#5E8E7E",
     "edgeLabelColor": "#7E9A8C",
     "roles": {
-      "primary":   {"fill": "#1E3A32", "stroke": "#5E8E7E"},
-      "success":   {"fill": "#24352A", "stroke": "#7EA86E"},
-      "info":      {"fill": "#2E3A44", "stroke": "#6E9ABE"},
-      "neutral":   {"fill": "#1A2824", "stroke": "#4E6E62"},
-      "warning":   {"fill": "#3E2E14", "stroke": "#C9A86A"},
-      "danger":    {"fill": "#421E1A", "stroke": "#C25E50"},
-      "accent":    {"fill": "#3E1A28", "stroke": "#C9607E", "font": "#E8A0B4"}
+      "primary": {
+        "fill": "#1E3A32",
+        "stroke": "#5E8E7E"
+      },
+      "success": {
+        "fill": "#24352A",
+        "stroke": "#7EA86E"
+      },
+      "info": {
+        "fill": "#2E3A44",
+        "stroke": "#6E9ABE"
+      },
+      "neutral": {
+        "fill": "#1A2824",
+        "stroke": "#4E6E62"
+      },
+      "warning": {
+        "fill": "#3E2E14",
+        "stroke": "#C9A86A"
+      },
+      "danger": {
+        "fill": "#421E1A",
+        "stroke": "#C25E50"
+      },
+      "accent": {
+        "fill": "#3E1A28",
+        "stroke": "#C9607E",
+        "font": "#E8A0B4"
+      }
     },
-    "caption": {"bg": "#1A2824", "stroke": "#3E5A50", "color": "#7E9A8C"}
+    "caption": {
+      "bg": "#1A2824",
+      "stroke": "#3E5A50",
+      "color": "#7E9A8C"
+    }
   }
 }
