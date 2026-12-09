@@ -345,10 +345,15 @@ def render_svg(spec, st, containers, sizes, placed, rel, offx, offy, pageW, page
         dx = (tx + tw / 2) - (sx + sw_ / 2); dy = (ty + th / 2) - (sy + sh_ / 2)
         if e.get("exit"):
             exs = e["exit"]
-        elif direction == "TB":
-            exs = "bottom" if dy >= 0 else "top"
         else:
-            exs = "right" if dx >= 0 else "left"
+            # 同行侧向判定：垂直区间重叠过半且水平分离明显 → 用相向左右锚点（避免连线横穿节点）
+            v_ov = min(sy + sh_, ty + th) - max(sy, ty)
+            if abs(dx) > 20 and v_ov > 0.5 * min(sh_, th):
+                exs = "right" if dx >= 0 else "left"
+            elif direction == "TB":
+                exs = "bottom" if dy >= 0 else "top"
+            else:
+                exs = "right" if dx >= 0 else "left"
         ens = e.get("entry") or OPP[exs]
         (ex, ey) = anchor(e["from"], exs); (ix, iy) = anchor(e["to"], ens)
         if e.get("dash") or e.get("color") == "dashed":

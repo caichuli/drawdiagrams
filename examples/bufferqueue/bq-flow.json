@@ -3,25 +3,128 @@
   "title": "BufferQueue 使用步骤 · 生产-消费循环",
   "direction": "TB",
   "nodes": [
-    { "id": "init", "label": "初始化 BufferQueue", "shape": "pill", "color": "accent", "w": 130, "x": 495, "y": 30 },
-    { "id": "deq", "label": "dequeueBuffer", "subtitle": "生产者申请 FREE Slot", "color": "info", "w": 200, "x": 460, "y": 114 },
-    { "id": "req", "label": "requestBuffer（可选）", "subtitle": "获取 Buffer 引用 · 亦可经 Slot 索引", "color": "info", "w": 200, "x": 460, "y": 226 },
-    { "id": "fill", "label": "填充图形数据", "subtitle": "lockCanvas → 绘制写入 Buffer", "color": "info", "w": 200, "x": 460, "y": 338 },
-    { "id": "enq", "label": "queueBuffer 入队", "subtitle": "记录 Fence · 回调 onFrameAvailable", "color": "accent", "w": 200, "x": 460, "y": 450 },
-    { "id": "acq", "label": "acquireBuffer", "subtitle": "消费者从 mQueue 队首取出", "color": "success", "w": 200, "x": 460, "y": 562 },
-    { "id": "consume", "label": "消费", "subtitle": "SurfaceFlinger 合成 / GL 渲染", "color": "success", "w": 200, "x": 460, "y": 674 },
-    { "id": "rel", "label": "releaseBuffer", "subtitle": "归还 FREE · 回调 onBufferReleased", "color": "success", "w": 200, "x": 460, "y": 786 },
-    { "id": "reuse", "label": "Buffer 循环复用", "subtitle": "回到 FREE · 等待下次 dequeue", "color": "neutral", "w": 200, "x": 160, "y": 786 }
+    {
+      "id": "init",
+      "label": "初始化 BufferQueue",
+      "shape": "pill",
+      "color": "accent",
+      "w": 130,
+      "x": 495,
+      "y": 30
+    },
+    {
+      "id": "deq",
+      "label": "dequeueBuffer",
+      "subtitle": "生产者申请 FREE Slot",
+      "color": "info",
+      "w": 200,
+      "x": 460,
+      "y": 114
+    },
+    {
+      "id": "req",
+      "label": "requestBuffer（可选）",
+      "subtitle": "获取 Buffer 引用 · 亦可经 Slot 索引",
+      "color": "info",
+      "w": 200,
+      "x": 460,
+      "y": 226
+    },
+    {
+      "id": "fill",
+      "label": "填充图形数据",
+      "subtitle": "lockCanvas → 绘制写入 Buffer",
+      "color": "info",
+      "w": 200,
+      "x": 460,
+      "y": 338
+    },
+    {
+      "id": "enq",
+      "label": "queueBuffer 入队",
+      "subtitle": "记录 Fence · 回调 onFrameAvailable",
+      "color": "accent",
+      "w": 200,
+      "x": 460,
+      "y": 450
+    },
+    {
+      "id": "acq",
+      "label": "acquireBuffer",
+      "subtitle": "消费者从 mQueue 队首取出",
+      "color": "success",
+      "w": 200,
+      "x": 460,
+      "y": 562
+    },
+    {
+      "id": "consume",
+      "label": "消费",
+      "subtitle": "SurfaceFlinger 合成 / GL 渲染",
+      "color": "success",
+      "w": 200,
+      "x": 460,
+      "y": 674
+    },
+    {
+      "id": "rel",
+      "label": "releaseBuffer",
+      "subtitle": "归还 FREE · 回调 onBufferReleased",
+      "color": "success",
+      "w": 200,
+      "x": 460,
+      "y": 786
+    },
+    {
+      "id": "reuse",
+      "label": "Buffer 循环复用",
+      "subtitle": "回到 FREE · 等待下次 dequeue",
+      "color": "neutral",
+      "w": 200,
+      "x": 160,
+      "y": 786
+    }
   ],
   "edges": [
-    { "from": "init", "to": "deq" },
-    { "from": "deq", "to": "req" },
-    { "from": "req", "to": "fill" },
-    { "from": "fill", "to": "enq" },
-    { "from": "enq", "to": "acq" },
-    { "from": "acq", "to": "consume" },
-    { "from": "consume", "to": "rel" },
-    { "from": "rel", "to": "reuse", "exit": "left", "entry": "right" },
-    { "from": "reuse", "to": "deq", "exit": "top", "entry": "left", "dash": true, "label": "循环" }
+    {
+      "from": "init",
+      "to": "deq"
+    },
+    {
+      "from": "deq",
+      "to": "req"
+    },
+    {
+      "from": "req",
+      "to": "fill"
+    },
+    {
+      "from": "fill",
+      "to": "enq"
+    },
+    {
+      "from": "enq",
+      "to": "acq"
+    },
+    {
+      "from": "acq",
+      "to": "consume"
+    },
+    {
+      "from": "consume",
+      "to": "rel"
+    },
+    {
+      "from": "rel",
+      "to": "reuse"
+    },
+    {
+      "from": "reuse",
+      "to": "deq",
+      "exit": "top",
+      "entry": "left",
+      "dash": true,
+      "label": "循环"
+    }
   ]
 }
