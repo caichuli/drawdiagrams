@@ -1,0 +1,28 @@
+{
+  "style": "paper-pastel",
+  "title": "软件项目立项至验收流程",
+  "direction": "TB",
+  "nodes": [
+    { "id": "start", "label": "立项申请", "shape": "pill", "color": "accent", "w": 130, "x": 465, "y": 30 },
+    { "id": "req", "label": "需求分析", "subtitle": "需求调研 · 编制 SRS", "color": "info", "w": 200, "x": 430, "y": 114 },
+    { "id": "dev", "label": "设计开发", "subtitle": "概要/详细设计 · 编码实现", "color": "primary", "w": 200, "x": 430, "y": 226 },
+    { "id": "test", "label": "系统测试", "subtitle": "集成 · 性能 · 回归", "color": "info", "w": 200, "x": 430, "y": 338 },
+    { "id": "d4", "label": "测试通过？", "shape": "diamond", "color": "warning", "w": 170, "h": 90, "x": 445, "y": 450 },
+    { "id": "uat", "label": "UAT 验收", "subtitle": "客户参与 · 真实场景验证", "color": "info", "w": 200, "x": 430, "y": 584 },
+    { "id": "d5", "label": "验收通过？", "shape": "diamond", "color": "warning", "w": 170, "h": 90, "x": 445, "y": 696 },
+    { "id": "end", "label": "上线交付", "shape": "pill", "color": "success", "w": 130, "x": 465, "y": 830 },
+    { "id": "rework", "label": "返工修复", "subtitle": "修复后重新测试", "color": "warning", "w": 170, "x": 140, "y": 584 }
+  ],
+  "edges": [
+    { "from": "start", "to": "req" },
+    { "from": "req", "to": "dev" },
+    { "from": "dev", "to": "test" },
+    { "from": "test", "to": "d4" },
+    { "from": "d4", "to": "uat", "label": "通过" },
+    { "from": "uat", "to": "d5" },
+    { "from": "d5", "to": "end", "label": "通过" },
+    { "from": "d4", "to": "rework", "label": "不通过", "exit": "left", "entry": "right", "color": "danger" },
+    { "from": "d5", "to": "rework", "label": "不通过", "exit": "left", "entry": "right", "color": "danger" },
+    { "from": "rework", "to": "test", "exit": "top", "entry": "left", "dash": true, "label": "回归" }
+  ]
+}

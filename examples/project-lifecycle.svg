@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="610" height="1016" viewBox="0 0 610 1016" font-family="Helvetica" font-size="12">
+<defs>
+<marker id="arr0" markerWidth="11" markerHeight="10" refX="9.4" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6E6C64"/></marker>
+<marker id="arr1" markerWidth="11" markerHeight="10" refX="9.4" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#D97F6B"/></marker>
+<marker id="arr2" markerWidth="11" markerHeight="10" refX="9.4" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7FA8D9"/></marker>
+<filter id="ns" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="2.2" flood-color="#000000" flood-opacity="0.15"/></filter>
+</defs>
+<rect width="610" height="1016" fill="#ECEAE0"/>
+<text x="305" y="38" text-anchor="middle" font-size="20" font-weight="bold" fill="#2B2A26">软件项目立项至验收流程</text>
+<g filter="url(#ns)"><rect x="385" y="116" width="130" height="40" rx="20" fill="#FBE4D2" stroke="#E09A6F" stroke-width="1.5"/><text x="450.0" y="140" text-anchor="middle" font-size="12" fill="#C96F4A">立项申请</text></g>
+<g filter="url(#ns)"><rect x="350" y="200" width="200" height="68" rx="10" fill="#DBEBF7" stroke="#6FA8C9" stroke-width="1.5"/><text x="450.0" y="230.0" text-anchor="middle" font-size="12" fill="#2B2A26">需求分析</text><text x="450.0" y="248.0" text-anchor="middle" font-size="9" fill="#8A877B">需求调研 · 编制 SRS</text></g>
+<g filter="url(#ns)"><rect x="350" y="312" width="200" height="68" rx="10" fill="#E4DEF8" stroke="#9F8BD9" stroke-width="1.5"/><text x="450.0" y="342.0" text-anchor="middle" font-size="12" fill="#2B2A26">设计开发</text><text x="450.0" y="360.0" text-anchor="middle" font-size="9" fill="#8A877B">概要/详细设计 · 编码实现</text></g>
+<g filter="url(#ns)"><rect x="350" y="424" width="200" height="68" rx="10" fill="#DBEBF7" stroke="#6FA8C9" stroke-width="1.5"/><text x="450.0" y="454.0" text-anchor="middle" font-size="12" fill="#2B2A26">系统测试</text><text x="450.0" y="472.0" text-anchor="middle" font-size="9" fill="#8A877B">集成 · 性能 · 回归</text></g>
+<g filter="url(#ns)"><polygon points="450.0,536 535,581.0 450.0,626 365,581.0" fill="#FBE4D2" stroke="#E09A6F" stroke-width="1.5"/><text x="450.0" y="585" text-anchor="middle" font-size="12" fill="#2B2A26">测试通过？</text></g>
+<g filter="url(#ns)"><rect x="350" y="670" width="200" height="68" rx="10" fill="#DBEBF7" stroke="#6FA8C9" stroke-width="1.5"/><text x="450.0" y="700.0" text-anchor="middle" font-size="12" fill="#2B2A26">UAT 验收</text><text x="450.0" y="718.0" text-anchor="middle" font-size="9" fill="#8A877B">客户参与 · 真实场景验证</text></g>
+<g filter="url(#ns)"><polygon points="450.0,782 535,827.0 450.0,872 365,827.0" fill="#FBE4D2" stroke="#E09A6F" stroke-width="1.5"/><text x="450.0" y="831" text-anchor="middle" font-size="12" fill="#2B2A26">验收通过？</text></g>
+<g filter="url(#ns)"><rect x="385" y="916" width="130" height="40" rx="20" fill="#D6E8DA" stroke="#7FB98F" stroke-width="1.5"/><text x="450.0" y="940" text-anchor="middle" font-size="12" fill="#2B2A26">上线交付</text></g>
+<g filter="url(#ns)"><rect x="60" y="670" width="170" height="68" rx="10" fill="#FBE4D2" stroke="#E09A6F" stroke-width="1.5"/><text x="145.0" y="700.0" text-anchor="middle" font-size="12" fill="#2B2A26">返工修复</text><text x="145.0" y="718.0" text-anchor="middle" font-size="9" fill="#8A877B">修复后重新测试</text></g>
+<path d="M450,156 L450,200" fill="none" stroke="#6E6C64" stroke-width="1.5" marker-end="url(#arr0)"/>
+<path d="M450,268 L450,312" fill="none" stroke="#6E6C64" stroke-width="1.5" marker-end="url(#arr0)"/>
+<path d="M450,380 L450,424" fill="none" stroke="#6E6C64" stroke-width="1.5" marker-end="url(#arr0)"/>
+<path d="M450,492 L450,536" fill="none" stroke="#6E6C64" stroke-width="1.5" marker-end="url(#arr0)"/>
+<path d="M450,626 L450,670" fill="none" stroke="#6E6C64" stroke-width="1.5" marker-end="url(#arr0)"/>
+<text x="450" y="643" text-anchor="middle" font-size="10" fill="#8A877B" paint-order="stroke" stroke="#ECEAE0" stroke-width="4">通过</text>
+<path d="M450,738 L450,782" fill="none" stroke="#6E6C64" stroke-width="1.5" marker-end="url(#arr0)"/>
+<path d="M450,872 L450,916" fill="none" stroke="#6E6C64" stroke-width="1.5" marker-end="url(#arr0)"/>
+<text x="450" y="889" text-anchor="middle" font-size="10" fill="#8A877B" paint-order="stroke" stroke="#ECEAE0" stroke-width="4">通过</text>
+<path d="M365,581 L308,581 Q298,581 298,592 L298,693 Q298,704 286,704 L230,704" fill="none" stroke="#D97F6B" stroke-width="1.5" marker-end="url(#arr1)"/>
+<text x="298" y="638" text-anchor="middle" font-size="10" fill="#8A877B" paint-order="stroke" stroke="#ECEAE0" stroke-width="4">不通过</text>
+<path d="M365,827 L308,827 Q298,827 298,816 L298,715 Q298,704 286,704 L230,704" fill="none" stroke="#D97F6B" stroke-width="1.5" marker-end="url(#arr1)"/>
+<text x="298" y="760" text-anchor="middle" font-size="10" fill="#8A877B" paint-order="stroke" stroke="#ECEAE0" stroke-width="4">不通过</text>
+<path d="M145,670 L145,469 Q145,458 156,458 L350,458" fill="none" stroke="#7FA8D9" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arr2)"/>
+<text x="248" y="453" text-anchor="middle" font-size="10" fill="#8A877B" paint-order="stroke" stroke="#ECEAE0" stroke-width="4">回归</text>
+</svg>
