@@ -21,7 +21,7 @@
     { "from": "enq", "to": "acq" },
     { "from": "acq", "to": "consume" },
     { "from": "consume", "to": "rel" },
-    { "from": "rel", "to": "reuse" },
+    { "from": "rel", "to": "reuse", "exit": "left", "entry": "right" },
     { "from": "reuse", "to": "deq", "exit": "top", "entry": "left", "dash": true, "label": "循环" }
   ]
 }
