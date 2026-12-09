@@ -34,11 +34,25 @@ JSON 规格进，`.drawio` + `.svg` + `.preview.html` 三件套出。
 
 ## 🎨 风格画廊
 
-同一张流程图 × 31 种风格，点开即看：
+同一张「立项至验收」流程图 × 31 种风格，按类预览（图均为脚本自动导出）：
 
-**[assets/example-styles-gallery.html](assets/example-styles-gallery.html)**
+**暗色系（9 种）**
 
-也可以用自己的图一键生成：
+![暗色系风格](assets/gallery/dark.png)
+
+**商务 / 工程系（8 种）**
+
+![商务工程系风格](assets/gallery/business.png)
+
+**清新 / 暖色系（8 种）**
+
+![清新暖色系风格](assets/gallery/fresh.png)
+
+**质感系（6 种）**
+
+![质感系风格](assets/gallery/texture.png)
+
+交互版画廊（可缩放）见 **[assets/example-styles-gallery.html](assets/example-styles-gallery.html)**，或用自己的图一键生成：
 
 ```bash
 python scripts/make_gallery.py examples/project-lifecycle.json
@@ -104,6 +118,20 @@ python scripts/make_gallery.py examples/project-lifecycle.json
 </details>
 
 ## 🚀 快速开始
+
+### 输入形式：文字 / 文章 / JSON 都行
+
+**最常用的方式：直接给一段文字**——按时间顺序描述一个过程、一篇流程说明、一份会议纪要、一篇操作手册都可以：
+
+> 用户反馈的问题先由客服收集整理，形成缺陷报告后提交给开发团队。开发定位问题：如果是紧急缺陷，立即修复并走热修复发布通道；否则进入正常版本迭代排期。修复完成后必须经过测试验证，验证通过才能发布上线。上线后由客服跟进回访，确认用户满意后关闭工单。
+
+自动提取为流程图（识别顺序词、分支条件、参与角色、产出物）：
+
+![从文字生成的缺陷处理流程](examples/from-text/defect-flow.svg)
+
+完整对照（原文 → 提取的 spec → 生成结果）见 [examples/from-text/](examples/from-text/)。
+
+也可以直接写结构化 spec JSON（见 [规格说明](#-规格说明)），或介于两者之间——只给要点清单，由 Agent 补全布局细节。
 
 ### 1. 写规格 JSON
 

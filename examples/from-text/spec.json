@@ -1,0 +1,27 @@
+{
+  "style": "paper-pastel",
+  "title": "缺陷处理流程",
+  "direction": "TB",
+  "nodes": [
+    { "id": "start", "label": "用户反馈", "shape": "pill", "color": "accent", "w": 130, "x": 465, "y": 30 },
+    { "id": "collect", "label": "客服收集整理", "subtitle": "提炼关键信息", "color": "info", "w": 200, "x": 430, "y": 114 },
+    { "id": "report", "label": "缺陷报告", "shape": "document", "color": "neutral", "w": 200, "h": 56, "x": 430, "y": 226 },
+    { "id": "locate", "label": "开发定位", "subtitle": "评估严重程度与影响范围", "color": "info", "w": 200, "x": 430, "y": 326 },
+    { "id": "d1", "label": "是否紧急？", "shape": "diamond", "color": "warning", "w": 170, "h": 90, "x": 445, "y": 438 },
+    { "id": "hot", "label": "紧急修复", "subtitle": "热修复发布通道", "color": "danger", "w": 200, "x": 720, "y": 444 },
+    { "id": "sched", "label": "排期修复", "subtitle": "纳入版本迭代", "color": "neutral", "w": 200, "x": 140, "y": 444 },
+    { "id": "verify", "label": "测试验证", "subtitle": "回归通过方可发布", "color": "info", "w": 200, "x": 430, "y": 600 },
+    { "id": "end", "label": "上线 · 回访 · 关闭工单", "shape": "pill", "color": "success", "w": 220, "x": 420, "y": 712 }
+  ],
+  "edges": [
+    { "from": "start", "to": "collect" },
+    { "from": "collect", "to": "report" },
+    { "from": "report", "to": "locate" },
+    { "from": "locate", "to": "d1" },
+    { "from": "d1", "to": "hot", "label": "紧急", "exit": "right", "entry": "left", "color": "danger" },
+    { "from": "d1", "to": "sched", "label": "不紧急", "exit": "left", "entry": "right" },
+    { "from": "hot", "to": "verify", "exit": "bottom", "entry": "top" },
+    { "from": "sched", "to": "verify", "exit": "bottom", "entry": "left", "dash": true },
+    { "from": "verify", "to": "end" }
+  ]
+}
