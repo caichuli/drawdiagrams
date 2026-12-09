@@ -28,7 +28,7 @@ JSON 规格进，`.drawio` + `.svg` + `.preview.html` 三件套出。
 `paper-pastel`（奶油纸感）—— 主线纵向居中、判定菱形 + 左侧共用返工通道、
 奶油底 `#ECEAE0`、粉彩节点、节点内小字副标题、柔和投影：
 
-![paper-pastel 基准图](assets/reference-paper-pastel.png)
+![paper-pastel 基准图](https://cdn.jsdelivr.net/gh/caichuli/drawdiagrams@main/assets/reference-paper-pastel.png)
 
 > 基准图规格：[assets/example-paper-pastel.json](assets/example-paper-pastel.json)
 
@@ -38,19 +38,19 @@ JSON 规格进，`.drawio` + `.svg` + `.preview.html` 三件套出。
 
 **暗色系（9 种）**
 
-![暗色系风格](assets/gallery/dark.png)
+![暗色系风格](https://cdn.jsdelivr.net/gh/caichuli/drawdiagrams@main/assets/gallery/dark.png)
 
 **商务 / 工程系（8 种）**
 
-![商务工程系风格](assets/gallery/business.png)
+![商务工程系风格](https://cdn.jsdelivr.net/gh/caichuli/drawdiagrams@main/assets/gallery/business.png)
 
 **清新 / 暖色系（8 种）**
 
-![清新暖色系风格](assets/gallery/fresh.png)
+![清新暖色系风格](https://cdn.jsdelivr.net/gh/caichuli/drawdiagrams@main/assets/gallery/fresh.png)
 
 **质感系（6 种）**
 
-![质感系风格](assets/gallery/texture.png)
+![质感系风格](https://cdn.jsdelivr.net/gh/caichuli/drawdiagrams@main/assets/gallery/texture.png)
 
 交互版画廊（可缩放）见 **[assets/example-styles-gallery.html](assets/example-styles-gallery.html)**，或用自己的图一键生成：
 
@@ -127,7 +127,7 @@ python scripts/make_gallery.py examples/project-lifecycle.json
 
 自动提取为流程图（识别顺序词、分支条件、参与角色、产出物）：
 
-![从文字生成的缺陷处理流程](examples/from-text/defect-flow.svg)
+![从文字生成的缺陷处理流程](https://cdn.jsdelivr.net/gh/caichuli/drawdiagrams@main/examples/from-text/defect-flow.svg)
 
 完整对照（原文 → 提取的 spec → 生成结果）见 [examples/from-text/](examples/from-text/)。
 
